@@ -16,7 +16,7 @@ Newest first: date, business, owner met (y/n), outcome, next step.
 | 6 | Old Lake Joinery | not found (family owned) | 9B Chestnut Rd, Port Macquarie | 02 6581 1440 | https://officeflow.measureflow.com.au/preview/apps/?n=Old%20Lake%20Joinery&s=oldlakejoinery.com.au&l=https%3A%2F%2Foldlakejoinery.com.au%2Fwp-content%2Fuploads%2F2022%2F09%2FOldLakeJoinery_logo.svg | follow-up went 27 Nov |
 | + | Hastings Kitchens (Wauchope, after 1 Dec follow-up) | not found (Hastings Kitchen Company Pty Ltd; open Mon-Fri 9-5) | 202 High St, Wauchope | 02 6586 4545 | see contacts.csv | opened first email |
 
-List builder checked all rows 30 Nov. Mid Coast Kitchens hours: Mon-Thu 8-4, Fri 8-1:30.
+List builder checked all rows 30 Nov; re-checked 1 Dec: Concept Kitchens is MAGCORD PTY LTD (ABN 41 629 304 356) - an ASIC extract would name the director; Mid Coast Kitchens unconfirmed lead "A.L Inwood & D.J Shipley" (D&B) - ask before using surnames; no owner found for Unique Design, Old Lake or Hastings. Mid Coast Kitchens hours: Mon-Thu 8-4, Fri 8-1:30.
 
 ## Warm - Paul to contact
 Waiting for Paul's list of CabinetCare partners and MeasureFlow customers (due Fri 4 Dec).
