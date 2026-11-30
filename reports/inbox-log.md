@@ -2,6 +2,7 @@
 
 Newest first: when checked, what was found.
 
+- 1 Dec 2026 07:53: 10 campaign sends checked: no bounces, complaints or failures (Karve sent today, delivered; Macleay Valley, Hastings, Mid Coast, CDCM opened; rest delivered). No new campaign replies (inbox, archive, spam). Pending follow-ups: Hastings today 8:30am, Macleay Valley Thu 3 Dec 8:30am, Karve Fri 4 Dec 8:30am. Nothing to act on.
 - 30 Nov 2026 11:54: 9 campaign sends checked: no bounces, complaints or failures (Macleay Valley, Hastings, Mid Coast, CDCM opened; rest delivered). No new campaign replies (inbox, archive, spam). Pending follow-ups: Hastings Tue 1 Dec 8:30am, Macleay Valley Thu 3 Dec 8:30am. Nothing to act on.
 - 30 Nov 2026 11:53: 9 campaign sends checked: no bounces, complaints or failures (Macleay Valley sent today, opened; Hastings, Mid Coast, CDCM opened; rest delivered). No new campaign replies since the CDCM unsubscribe (spam/archive empty). Pending follow-ups: Hastings Tue 1 Dec 8:30am, Macleay Valley Thu 3 Dec 8:30am. Nothing to act on.
 - 27 Nov 2026 11:54: 9 campaign businesses checked: no bounces, complaints or failures (all delivered; CDCM, Hastings, Mid Coast opened). Follow-ups for Old Lake and Mid Coast delivered 8:30am. No new campaign replies since the 9:30am CDCM unsubscribe (already handled). Pending follow-ups: Hastings Tue 1 Dec. Nothing to act on.
