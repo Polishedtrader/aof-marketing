@@ -17,6 +17,13 @@ Newest first: date, business, owner met (y/n), outcome, next step.
 | + | Hastings Kitchens (Wauchope, after 1 Dec follow-up) | not found (Hastings Kitchen Company Pty Ltd; open Mon-Fri 9-5) | 202 High St, Wauchope | 02 6586 4545 | see contacts.csv | opened first email |
 
 List builder checked all rows 30 Nov; re-checked 1 Dec: Concept Kitchens is MAGCORD PTY LTD (ABN 41 629 304 356) - an ASIC extract would name the director; Mid Coast Kitchens unconfirmed lead "A.L Inwood & D.J Shipley" (D&B) - ask before using surnames; no owner found for Unique Design, Old Lake or Hastings. Mid Coast Kitchens hours: Mon-Thu 8-4, Fri 8-1:30.
+2 Dec re-check: still no owner for Concept, Unique Design, Old Lake, Hastings (own sites and ABN Lookup blocked to the researcher this run). Unique Design: Localsearch still says Unit 3 & 4, 40 Uralla Rd - ring 0455 494 140 before going. Old Lake: Facebook handle /9BChestnut confirms 9B.
+
+Next after their follow-ups (Macleay Valley 3 Dec, Karve 4 Dec):
+| Business | Owner | Address | Phone | Note |
+|---|---|---|---|---|
+| Macleay Valley Kitchens & Joinery | Scott (surname not found) | 18 Zylpha Dr, South Kempsey | 0468 947 640 | List builder to fill: surname |
+| Karve Kitchens & Joinery | not found (reviews thank Ben and Dave) | Taree - street not published | 02 5594 1109 | List builder to fill: owner, street |
 
 ## Warm - Paul to contact
 Waiting for Paul's list of CabinetCare partners and MeasureFlow customers (due Fri 4 Dec).
