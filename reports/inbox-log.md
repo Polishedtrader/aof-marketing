@@ -2,6 +2,7 @@
 
 Newest first: when checked, what was found.
 
+- 2 Dec 2026 11:53: 11 campaign sends checked: no bounces, complaints or failures (Willow Joinery sent today, delivered; Karve, Macleay Valley, Hastings, Mid Coast, CDCM opened; rest delivered). No new campaign replies since 1 Dec 11:53 (inbox, archive, spam). Pending follow-ups: Macleay Valley Thu 3 Dec 8:30am, Karve Fri 4 Dec 8:30am, Willow Mon 7 Dec 8:30am. Nothing to act on.
 - 1 Dec 2026 11:53: 10 campaign sends checked: no bounces, complaints or failures (Hastings follow-up delivered 8:30am; Karve delivered; Macleay Valley, Hastings, Mid Coast, CDCM opened; rest delivered). No new campaign replies since 07:53 (inbox, archive, spam). Pending follow-ups: Macleay Valley Thu 3 Dec 8:30am, Karve Fri 4 Dec 8:30am. Nothing to act on.
 - 1 Dec 2026 07:53: 10 campaign sends checked: no bounces, complaints or failures (Karve sent today, delivered; Macleay Valley, Hastings, Mid Coast, CDCM opened; rest delivered). No new campaign replies (inbox, archive, spam). Pending follow-ups: Hastings today 8:30am, Macleay Valley Thu 3 Dec 8:30am, Karve Fri 4 Dec 8:30am. Nothing to act on.
 - 30 Nov 2026 11:54: 9 campaign sends checked: no bounces, complaints or failures (Macleay Valley, Hastings, Mid Coast, CDCM opened; rest delivered). No new campaign replies (inbox, archive, spam). Pending follow-ups: Hastings Tue 1 Dec 8:30am, Macleay Valley Thu 3 Dec 8:30am. Nothing to act on.
