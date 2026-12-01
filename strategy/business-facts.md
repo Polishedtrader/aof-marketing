@@ -106,6 +106,7 @@ What the team knows about the business, and what it still needs from Paul. Updat
 - Working backwards (team estimate, to be checked against real results each month):
   2 sales <- ~8 owner conversations (visit/call) <- ~50-60 businesses emailed + followed up a month
   = 2-3 new businesses a day on weekdays. One a day (~20/month) won't reach the target on its own.
+  Decision (Paul, 1 Dec 2026): 3 a day from 12 Jan 2027; 1 a day until the Christmas pause (owners have had enough before Christmas).
 
 ## Still needed from Paul (most useful first)
 2. The two customers: who, what they bought, results so far, and whether we may name them or ask for a quote.
