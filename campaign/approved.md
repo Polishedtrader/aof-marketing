@@ -3,9 +3,9 @@
 Paul signs these off at the Friday sales meeting. Once listed here, the team runs them without asking again.
 Newest first: date approved, what, where the copy is, start date.
 
-- 1 Dec 2026 - VOLUME: 3 new businesses a day from Mon 12 Jan 2027 (Paul: "Start that next year. Everyone has had enough"). Until the Christmas pause it stays 1 a day. Each of the 3 gets its own follow-up 3 working days later at 8:30am. - from 12 Jan 2027.
+- 1 Dec 2026 - VOLUME: 3 new businesses a day from Mon 18 Jan 2027 (Paul: "Start that next year. Everyone has had enough"). Until the Christmas pause it stays 1 a day. Each of the 3 gets its own follow-up 3 working days later at 8:30am. - from 18 Jan 2027 (Paul, 1 Dec: restart moved from 12 to 18 Jan).
 - 27 Nov 2026 - PAID ADS ON HOLD (Paul). Channel = cabinet-maker Facebook group posts, packs ready to approve and load with tracked links. First pack: social/group-posts-2026-12/ (10 posts) - awaiting Paul's OK.
-- 27 Nov 2026 - CHRISTMAS PAUSE: last new first emails Fri 11 Dec; NO new first emails Mon 14 Dec - Fri 9 Jan (follow-ups already booked still go). Restart Mon 12 Jan. - running from 14 Dec.
+- 27 Nov 2026 - CHRISTMAS PAUSE: last new first emails Fri 11 Dec; NO new first emails Mon 14 Dec - Fri 15 Jan (follow-ups already booked still go). Restart Mon 18 Jan (moved from 12 Jan by Paul, 1 Dec). - running from 14 Dec.
 - 27 Nov 2026 - SEND TIME: first emails go at about 7:30am Sydney (Email writer runs 7:27am weekdays). Follow-ups stay 8:30am. - from Mon 30 Nov.
 - 27 Nov 2026 - SUBJECT TEST: next 10 queued businesses alternate A (current subject) / B ("<Business>'s own customer app") - list in `campaign/subject-test.csv`, built by `build_apps.py`. Report opens/clicks/replies A vs B in the weekly Email report. - from Mon 30 Nov.
 - 27 Nov 2026 - "I'M LOCAL TOO" LINE for Mid North Coast businesses (queue priority "0 Mid North Coast", Coffs Harbour to Taree), first email only: "I'm local too, based in Beechwood on the Mid North Coast, so if it's easier I'm happy to drop in and show you in person." - built by `build_apps.py` - from Mon 30 Nov.
