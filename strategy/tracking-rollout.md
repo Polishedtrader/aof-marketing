@@ -38,3 +38,4 @@ Owner in brackets. Tick as done. Nothing is spent until Paul approves a campaign
   put IDs in Netlify (site measureflowecosystem) env vars NEXT_PUBLIC_GOOGLE_TAG_ID and
   NEXT_PUBLIC_GOOGLE_ADS_CONVERSION, then trigger deploy. Needed before the 12 Jan search ads.
 - 27 Nov 2:08pm: dev confirmed Pixel live on production (fbevents loads, tr?id=1179568654407034&ev=PageView sent). Paul's 2:05 Test events check was blank - likely deploy timing or a Chrome blocker.
+- 1 Dec: Paul's Events Manager check (3-30 Nov): 23 PageView events, all Browser, from ecosystem.measureflow.com.au, Fri 27 Nov 2pm to Mon 30 Nov 11am (1-3 per slot, incl. weekend). Last received 30 Nov. No Lead events yet (no form sends since 27 Nov). Pixel confirmed working; Lead event still untested.
