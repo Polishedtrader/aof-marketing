@@ -57,5 +57,24 @@ Paid ads approved as a 4-week capped test from Mon 12 Jan, max $1,200 total (Pro
 ## ON HOLD (Paul, 27 Nov 2026, 3:27pm)
 Paid ads held. Focus instead: posts in cabinet-maker Facebook groups - 10 ready to approve (social/group-posts-2026-12/), every link tagged so clicks are tracked and clickers join the Meta Pixel retargeting audience for later.
 
+## First draft (Strategist, 3 Dec 2026) - for when Paul lifts the hold
+- Dates: move to Mon 18 Jan - Fri 12 Feb to match the email restart (3 a day from 18 Jan).
+- Main channel: Google Search. People searching "joinery software" / "kitchen business CRM" are already looking;
+  Meta can't reliably target business owners any more (see ideas.md #2b), so Meta = retargeting only.
+- Keywords (phrase/exact): joinery job management software, cabinet maker software, kitchen business software,
+  CRM for kitchen business, kitchen and bathroom CRM, job management for cabinet makers. Render AI set (separate
+  ad group, to the Render AI page): kitchen rendering software, 3D kitchen render. Negatives: free, jobs, course,
+  salary, DIY, flat pack, IKEA, template. Competitor names: allowed as keywords in Google, but not in our ad text
+  as trademarks - leave out for the first test.
+- Retargeting (Meta): website visitors 30 days (Pixel live since 27 Nov, 23 PageViews so far - it needs ~100 people
+  before it will run; group posts are what fill it).
+- Budget options (4 weeks): $500 (Google only, ~$18/day); $1,000 (Google $25/day + Meta retargeting $10/day);
+  $1,200 cap as approved 27 Nov. Expected clicks/bookings: unknown until Keyword Planner shows AU volumes and bids -
+  we found no trustworthy figure. Kill rule stays: stop a channel at $600 with no owner conversation.
+- Message: "Your factory went CNC. Your office is still on paper." / "Made to measure, like your kitchens." /
+  "Your logo on your customers' phones." / "Built by a kitchen owner of 25 years. We train your staff."
+  / "Builds from $6,990." Landing: ecosystem booking form with source=google.
+- Paul's steps before the break if revived: Google Ads account + GA4, IDs into Netlify (already on the 27 Nov actions, by 18 Dec).
+
 ## Status
-- 26 Nov: requested by Paul. Not started.
+- 26 Nov: requested by Paul. 27 Nov: on hold. 3 Dec: first draft above; decision for Fri 4 Dec - keep the hold or plan 18 Jan.

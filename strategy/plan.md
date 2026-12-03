@@ -3,7 +3,7 @@
 
 # 90-day marketing plan
 
-Kept by the Strategist. Version 2, 26 Nov 2026 (v1 25 Nov). Covers 25 Nov 2026 - 28 Feb 2027.
+Kept by the Strategist. Version 3, 3 Dec 2026 (v2 26 Nov, v1 25 Nov). Covers 25 Nov 2026 - 28 Feb 2027.
 
 ## Goal
 3 new signed builds by 28 Feb 2027 (5 in total), from 15+ face-to-face owner conversations.
@@ -18,18 +18,30 @@ numbers from `reports/visits.md` as soon as there are 10 visits.
   is in front of the owner.
 
 ## Channels, in priority order
+0. **Ring every owner after their follow-up** to book a sit-down (from 8 Dec; weekly list from 18 Jan).
 1. **Warm introductions**: referrals from the two existing customers (Paul asks them himself), CabinetCare partners
    and MeasureFlow customers (Paul contacts them himself), and supplier reps. Highest sales per hour.
 2. **Paul's visits after the two emails**: owners only, per `reports/visits.md`. The core sales motion.
 3. **Proof**: one named quote or short video from a customer, used in emails, visits and social.
 4. **Cold email**: 1 a day, NSW Mid North Coast first. Keep it running and judge it after 20 sends (about 11 Dec).
-5. **Social, 3 posts a week**: supports credibility; don't expect direct sales from it.
-6. **Paid ads to owners (test)**: from 12 Jan, 4 weeks, capped at about $1,200 across LinkedIn (our own company list,
+5. **Owner Facebook groups (1-2 posts a week) + social**: proven reach (3K views in Nov); feeds the Pixel audience. Owner podcast test from Jan.
+6. **Paid ads to owners (test) - ON HOLD (Paul, 27 Nov)**: was from 12 Jan, 4 weeks, capped at about $1,200 across LinkedIn (our own company list,
    owner titles), Meta (retargeting demo visitors) and Google Search (exact phrases). Kill rule: stop if $600 is spent
    with no owner conversations. Needs Paul's approval and his card. See ideas.md #2b.
 7. Later (Feb+): trade bookkeepers/accountants, ACFA, trade media story, a local demo night.
 
+## Changes in v3 (3 Dec 2026)
+- Step after the follow-up is now a PHONE CALL to book a sit-down (proposal A, 4 Dec), not a cold drop-in: 0 visits
+  happened in 2 weeks. Drop-ins/visits are for booked sit-downs.
+- January push lines up with Paul's decisions: emails restart at 3 a day on Mon 18 Jan; sit-downs booked now for 18-29 Jan;
+  from 18 Jan Paul gets a weekly ring list (~15 owners).
+- Owner Facebook groups back in as channel 3 (proven reach in Nov); owner podcast added as a test (proposal B).
+- Paid ads on hold (Paul, 27 Nov). If revived: Google Search first from 18 Jan, small cap.
+- Pace check: 0 owner conversations from marketing in Dec so far vs 15 needed by 28 Feb. Most of the goal now rests
+  on 18 Jan - 28 Feb: ~6 weeks x ~3 conversations a week.
+
 ## This month's focus (Dec 2026)
+- NEW 3 Dec: "Book January now" phone hour, 8-9 Dec, 11 owners (proposal A, 4 Dec).
 - NEW 26 Nov: start the visits. One Port Macquarie drop-in morning before 4 Dec for the 6 shops already emailed
   (proposal A, 27 Nov), then a weekly drop-in list by town as each shop gets its follow-up. Visits logged so far: 0.
 - NEW 26 Nov: take CabinetCare partners and MeasureFlow customers out of the cold queue; Paul contacts them himself

@@ -6,6 +6,66 @@ Kept by the Strategist (Thursdays). Ranked by expected sales per hour of Paul's 
 Each: what, why (evidence + source), cost (time/money), expected result, cheap 1-2 week test, status.
 Status: new / proposed / approved / testing / worked / dropped (+ why).
 
+## Where we are (review, Thu 3 Dec 2026)
+- Still 2 sales, both from Paul's network. 0 from marketing. Owner conversations from marketing: 1 (Unique Coastal
+  Kitchens, inbound form 26 Nov, Paul spoke to her 27 Nov; next step not logged).
+- Cold email: 12 sent (19 Nov - 3 Dec), 0 bounces, 1 no-thanks (CDCM), 0 interested replies, 0 clicks reported.
+  Opens on 7 of 12 (opens are unreliable - Paul's BCC also counts). 9 shops have had both emails by Fri 4 Dec.
+- Visits logged: 0. The drop-in morning approved for 1-2 Dec isn't in reports/visits.md. Same gap as last week.
+- Group posts: proven reach (3K views/28 days in Nov); 2 packs (15 posts) waiting for Paul's OK; nothing tracked posted
+  yet. Pixel: 23 PageViews, 0 Leads.
+- Decisions since 27 Nov: 3 a day from Mon 18 Jan; Christmas pause 14 Dec - 15 Jan; paid ads on hold.
+- Warm list (CabinetCare partners, MeasureFlow customers) due from Paul Fri 4 Dec - not in yet.
+- Live sites still not readable from scheduled runs (fetch permission times out).
+
+## Rank this week (expected sales per hour of Paul's time)
+1. "Book January now" phone hour (#0c, NEW - proposal A for Fri 4 Dec) - replaces the drop-in as the step after emails
+2. CabinetCare partners / MeasureFlow customers first (#0b, approved, waiting on Paul's list)
+3. Proof + referrals from the two customers (#1, approved, due 11 Dec)
+4. Owner Facebook groups: weekly post (#10, RESTORED - approved 27 Nov, packs waiting)
+5. Supplier reps (#2, approved, by 18 Dec)
+6. Owner podcast guest spot (#12, NEW - proposal B)
+7. Founding-customer offer (#3, terms due 11 Dec)
+8. Paid ads (#2b, ON HOLD) - Google Search first if revived, from 18 Jan
+9. Bookkeepers (#5), ACFA (#6), HIA/MBA (#11), demo night (#8), trade media (#7)
+Drop-in round (#0a): not dropped, but superseded by calls before Christmas - drop-ins come back for booked sit-downs.
+
+## Ranked backlog additions (3 Dec 2026)
+
+### 0c. "Book January now": ring owners after the follow-up, book a sit-down - NEW, PROPOSED (meeting 4 Dec)
+- What: Paul rings each owner who has had both emails (11 by 8 Dec, CDCM excluded) and books a 30-min sit-down for
+  18-29 Jan. From 18 Jan, a weekly ring list from the Email writer (~15 a week at 3 sends a day).
+- Why: 0 visits in 2 weeks shows the drop-in is too expensive in Paul's time to happen in December. A call is ~5 min
+  vs ~40 for a drop-in; owners will diary a January time now when it costs them nothing. Founder-led direct contact is
+  how B2B firms win first customers (https://www.lennysnewsletter.com/p/how-todays-fastest-growing-b2b-businesses).
+- Cost: ~75 min of Paul's time, $0. Expected: 11 calls -> 6-8 owners reached -> 2-3 sit-downs -> ~0.5 sale (at 1 in 5).
+- Test: calls 8-9 Dec. Keep if >= 2 sit-downs booked. Full script: strategy/proposals/2026-12-04.md.
+
+### 12. Owner podcast: guest on The Joinery Business Podcast - NEW, PROPOSED (meeting 4 Dec)
+- What: Paul pitches an episode on "getting the joinery office off paper"; tagged link for listeners.
+- Why: an owner-audience show in season 6, sponsored by cabinetry software (Maxcut), runs owner case studies and
+  points to the "Joinery Business Hub" Facebook group
+  (https://www.audible.com.au/podcast/Season-6-Episode-40-From-No-Work-To-6-Months-Booked-Out-How-Holz-Kitchen-and-Joinery-Transformed-Their-Business/B0G1BP5B2S).
+- Cost: 5 min to pitch, ~1 hr to record, $0. Expected: unknown; content reusable in group posts.
+- Test: pitch week of 11 Jan; drop if no reply after one nudge by 5 Feb.
+
+### Competitor/market notes (3 Dec 2026)
+- Cabinetry software sells through owner channels, not just ads: Maxcut sponsors The Joinery Business Podcast (above);
+  Cabinetry.Online (integrates with Jobman) ran "The Cutting Edge - Cabinet Manufacturing Summit", Sydney, 12 Jun 2026,
+  for cabinet makers (https://www.eventbrite.com.au/e/the-cutting-edge-cabinet-manufacturing-summit-tickets-1981397650711).
+  Watch for a 2027 date - a cheap visitor ticket with the iPad demo.
+- Paper vs software (vendor data, treat as direction): Tradify's Pulse surveys say 39% of tradespeople spend 12+ hours a
+  week on paperwork, and UK trade owners who seldom feel in control mostly still use pen and paper
+  (https://blog.xero.com/au/news-events/right-tech-for-tradies-2021/, 2021, Tradify CEO). Usable as "time" framing,
+  not as a quoted stat in copy.
+- Jobman's site now redirects jobman.com.au -> jobman.com (couldn't read it this run).
+- No trustworthy AU cost-per-click figure found for "joinery/cabinet maker software" searches. Google Keyword Planner
+  (free once the Google Ads account exists) is the way to get real numbers.
+
+### 10. Owner Facebook groups - RESTORED (was dropped 26 Nov, wrongly)
+- Paul's 3 group posts drove 3K page views in Nov, and an owner group exists ("Joinery Business Hub", see #12).
+  Approved 27 Nov as a weekly post. 15 posts ready; none posted with tracked links yet.
+
 ## RESULT (Paul, 27 Nov 2026): posts in cabinet maker Facebook groups work
 - Facebook page analytics, last 28 days: 3K views (+4K%), 1.4K viewers, 184 engagements, 244 3-second views,
   22 one-minute views.
@@ -206,7 +266,7 @@ Dropped this week: owner Facebook groups (#10).
 - What: attend Biesse/Planit/ACFA events in Sydney as a visitor to meet owners. Low value per hour unless combined
   with Sydney visits. Watch for 2027 dates.
 
-### 10. Owner Facebook groups — DROPPED 26 Nov (for now)
+### 10. Owner Facebook groups — RESTORED 3 Dec (see top); old note below
 - Two weeks of searching found no public owner-only group for AU kitchen/joinery businesses. Revisit only if
   Paul says he's in one.
 
