@@ -24,3 +24,5 @@ None this week. (Last week's note stands: the Netlify demo-form notifications sh
 Nothing.
 ## Next week
 Twice-daily checks. Follow-ups for Karve, Willow, Concept Design and Viison land Fri-Wed, so the first real reply wave should come next week. Any interested reply goes to Paul straight away.
+
+_Updated 11:53am: still no replies, bounces or complaints; Karve follow-up delivered 8:30am._
