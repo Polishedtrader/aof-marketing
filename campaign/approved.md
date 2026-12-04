@@ -3,6 +3,12 @@
 Paul signs these off at the Friday sales meeting. Once listed here, the team runs them without asking again.
 Newest first: date approved, what, where the copy is, start date.
 
+- 4 Dec 2026 - PHONE HOUR (Proposal A, 4 Dec): Paul rings the owners who've had both emails, Tue 8 / Wed 9 Dec 7-8am, books 30-min sit-downs for 18-29 Jan; script in strategy/proposals/2026-12-04.md. From 18 Jan the sales meeting gives Paul a weekly ring list (~15) of owners whose follow-up has gone.
+- 4 Dec 2026 - PODCAST (Proposal B): Paul joins the "Joinery Business Hub" Facebook group now; team drafts a 120-word guest pitch for The Joinery Business Podcast, Paul sends week of 11 Jan. Drop if no reply after one nudge by 5 Feb.
+- 4 Dec 2026 - PAID ADS: stay on hold (sales manager's recommendation). Paul opens a Google Ads account before the break only to get free search volumes (Keyword Planner).
+- 4 Dec 2026 - SOCIAL PACKS 1 (social/group-posts-2026-12/, 10 posts) and 2 (social/group-posts-2026-12-09/, 5 posts) APPROVED for posting. Plan: 2 a week before the break (Tue + Thu evenings), starting "CNC vs paper" and "Where are we up to?".
+- 4 Dec 2026 - LIST: Designer Living Kitchens = chain (last); Logan Leigh = not a fit, never add.
+- 4 Dec 2026 - LOGO FORMAT FIX: email pictures convert any non-PNG/JPG logo (GIF, WebP, SVG) to PNG first (build_apps.py art_logo). Viison's first email had a blank badge; its follow-up was rebooked for 9 Dec 8:30am with the logo fixed.
 - 1 Dec 2026 - VOLUME: 3 new businesses a day from Mon 18 Jan 2027 (Paul: "Start that next year. Everyone has had enough"). Until the Christmas pause it stays 1 a day. Each of the 3 gets its own follow-up 3 working days later at 8:30am. - from 18 Jan 2027 (Paul, 1 Dec: restart moved from 12 to 18 Jan).
 - 27 Nov 2026 - PAID ADS ON HOLD (Paul). Channel = cabinet-maker Facebook group posts, packs ready to approve and load with tracked links. First pack: social/group-posts-2026-12/ (10 posts) - awaiting Paul's OK.
 - 27 Nov 2026 - CHRISTMAS PAUSE: last new first emails Fri 11 Dec; NO new first emails Mon 14 Dec - Fri 15 Jan (follow-ups already booked still go). Restart Mon 18 Jan (moved from 12 Jan by Paul, 1 Dec). - running from 14 Dec.

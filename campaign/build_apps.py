@@ -129,11 +129,18 @@ def protect(html):
     return html.replace("</style></head>", " " + css + "\n</style></head>", 1)
 
 
+def art_logo(u):
+    """The picture drawer only reads PNG/JPG reliably (a GIF logo came out blank for Viison, 4 Dec 2026), so any other
+    format (GIF, WebP, SVG, AVIF) goes through the site's image service as a PNG first."""
+    if re.search(r"\.(png|jpe?g)(\?|$)", u, re.I) or "/.netlify/images" in u: return u
+    return "https://officeflow.measureflow.com.au/.netlify/images?url=" + quote(u, safe="") + "&w=800&fm=png"
+
+
 def art(kind, biz, logo_raw, site, w, h, alt):
     """A picture from /email-art (web/netlify/edge-functions/email-art.tsx) drawn with their logo, so dark mode and
     Outlook can't change it."""
     q = {"k": kind, "n": biz}
-    if logo_src(logo_raw) or (logo_raw and biz in DARK): q["l"] = logo_raw
+    if logo_src(logo_raw) or (logo_raw and biz in DARK): q["l"] = art_logo(logo_raw)
     if biz in DARK: q["dk"] = "1"
     if WORDMARK.get(biz): q["w"] = WORDMARK[biz]
     ic = icon_src(ICON.get(biz, ""), site, logo_raw)
