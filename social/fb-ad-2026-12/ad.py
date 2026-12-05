@@ -12,7 +12,7 @@ def page(W,H,tall):
 *{{box-sizing:border-box;margin:0;padding:0}}
 body{{width:{W}px;height:{H}px;overflow:hidden;font-family:Inter,sans-serif;color:#fff;
 background:radial-gradient(circle at 80% 20%,#3a2416 0%,#0A0A0A 55%);position:relative}}
-.lg{{height:{90 if tall else 62}px;display:block}}
+.lg{{height:{90 if tall else 62}px;width:auto;display:block;align-self:flex-start}}
 .brand{{display:flex;align-items:center;gap:14px}}
 .ic{{width:52px;height:52px;border-radius:12px;border:3px solid #fff;display:flex;align-items:center;justify-content:center;font:800 22px Poppins}}
 .wm{{font:800 34px/1 Poppins}} .wm span{{color:#C1683A}} .eco{{font:600 12px Inter;letter-spacing:6px;color:#CFCAC2;margin-top:4px}}
@@ -37,7 +37,7 @@ position:relative;border:1px solid #bfb39f}}
 </style></head><body>{{BODY}}</body></html>"""
 def tall_body():
     return """<div style="padding:80px 64px 0">
-<img class="lg" src="LOGO">
+<img class="lg" src="@@LOGOSRC@@">
 <h1 style="margin-top:60px">$500K CNC in the factory.<br><span>Paper job folders in the office.</span></h1>
 <p class="sub" style="margin-top:20px;max-width:900px">Your machines are state of the art. Bring the office up to match: one system from first enquiry to five-star review.</p>
 <div style="display:flex;align-items:center;justify-content:space-between;margin-top:64px;zoom:1.13">
@@ -60,7 +60,7 @@ def tall_body():
 def wide_body():
     return """<div style="display:flex;height:100%;padding:38px 46px;gap:34px">
 <div style="flex:1.15;display:flex;flex-direction:column">
- <img class="lg" src="LOGO">
+ <img class="lg" src="@@LOGOSRC@@">
  <h1 style="margin-top:26px">$500K CNC in the factory.<br><span>Paper job folders in the office.</span></h1>
  <p class="sub" style="margin-top:14px">One system from first enquiry to five-star review. Your logo on your customers' phones.</p>
  <div class="eco-row" style="margin-top:auto">
@@ -83,7 +83,7 @@ async def main():
             folders="".join(f'<div class="f" style="transform:rotate({(-1)**i*(1.5+i%3)}deg);margin-left:{(i%3)*14}px"><span>{t}</span></div>' for i,t in enumerate(FOLDERS))
             steps="".join(f'<div class="st"><i></i><b>{a}</b><em>{c}</em></div>' for a,c in STEPS)
             phone=f'<div class="phone" style="{"" if tall else "transform:scale(.82);transform-origin:right center"}"><div class="ph-h"><b>Job 1043 &middot; Mitchell</b><small>YOUR LOGO HERE</small></div>{steps}</div>'
-            body=(tall_body() if tall else wide_body()).replace("FOLDERS",folders).replace("PHONE",phone).replace("LOGO",LOGO)
+            body=(tall_body() if tall else wide_body()).replace("FOLDERS",folders).replace("PHONE",phone).replace("@@LOGOSRC@@",LOGO)
             pg=await b.new_page(viewport={"width":W,"height":H})
             await pg.set_content(page(W,H,tall).replace("{BODY}",body)); await pg.wait_for_timeout(400)
             await pg.screenshot(path=f"{name}.png"); await pg.close()
