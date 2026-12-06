@@ -3,6 +3,7 @@
 Paul signs these off at the Friday sales meeting. Once listed here, the team runs them without asking again.
 Newest first: date approved, what, where the copy is, start date.
 
+- 7 Dec 2026 - NO AI IMAGES (Paul). Real content is the clear winner: same group (Cabinet Makers Australia) real kitchen photo 824 views (23 Nov) vs AI-made ad image 342 (5 Dec); real photo in Cabinet makers & shopfitters 431 (26 Nov). All posts and ads use REAL photos of real kitchens/jobs/workshops (Paul's) or real screenshots of the live system. No AI-generated people, offices or scenes. Short headline on the photo is fine.
 - 4 Dec 2026 - PHONE HOUR (Proposal A, 4 Dec): Paul rings the owners who've had both emails, Tue 8 / Wed 9 Dec 7-8am, books 30-min sit-downs for 18-29 Jan; script in strategy/proposals/2026-12-04.md. From 18 Jan the sales meeting gives Paul a weekly ring list (~15) of owners whose follow-up has gone.
 - 4 Dec 2026 - PODCAST (Proposal B): Paul joins the "Joinery Business Hub" Facebook group now; team drafts a 120-word guest pitch for The Joinery Business Podcast, Paul sends week of 11 Jan. Drop if no reply after one nudge by 5 Feb.
 - 4 Dec 2026 - PAID ADS: stay on hold (sales manager's recommendation). Paul opens a Google Ads account before the break only to get free search volumes (Keyword Planner).
