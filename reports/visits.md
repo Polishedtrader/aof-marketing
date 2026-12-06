@@ -23,14 +23,16 @@ List builder checked all rows 30 Nov; re-checked 1 Dec: Concept Kitchens is MAGC
 
 3 Dec re-check: still no owner for Concept (licences 331226C/201374C; staff Tara Dunn, Stephanie Boese), Unique Design (ABN 25 138 642 798), Old Lake (licence R66662), Hastings, Willow. ABN Lookup and the NSW Fair Trading licence check were blocked to the researcher again - Paul, a 2-minute licence lookup by hand (verify.licence.nsw.gov.au) would name most of these.
 
+7 Dec re-check: still no owner for Unique Design, Old Lake, Hastings, Willow, Viison (news names only staff: Helen Merchant, Taree showroom manager); Macleay's Scott still no surname; Mid Coast surnames still D&B only. Unique Design: still two addresses - ring 0455 494 140 first. These are Pty Ltds - an ASIC or NSW licence lookup by hand is the only way left.
+
 Next after their follow-ups (Macleay Valley 3 Dec, Karve 4 Dec):
 | Business | Owner | Address | Phone | Note |
 |---|---|---|---|---|
 | Macleay Valley Kitchens & Joinery | Scott (surname not found) | Lot 10-12 Queen St, South Kempsey (own site, 3 Dec; old listing 18 Zylpha Dr) | 0468 947 640 | surname still not found - ask for Scott |
 | Karve Kitchens & Joinery | Ben Pratten (director, own About page; Dave = workflow coordinator) | 67 Whitbread St, Taree | 0438 443 990 (site; directories 02 5594 1109) | filled 3 Dec |
-| Willow Joinery (follow-up Mon 7 Dec) | not found | 24 Arkwright Cres, Taree | (02) 6550 0578 (Houzz says 6550 0078) | owner still not found |
+| Willow Joinery (follow-up Mon 7 Dec) | not found | 24 Arkwright Cres, Taree | (02) 6550 0578 (confirmed 7 Dec: site, Manning River Times, TrueLocal; Houzz 0078 is a typo) | owner still not found |
 
 ## Warm - Paul to contact
-Waiting for Paul's list of CabinetCare partners and MeasureFlow customers (due Fri 4 Dec; not in leads/ or meetings/ at the 4 Dec List builder run).
+Waiting for Paul's list of CabinetCare partners and MeasureFlow customers (now due Fri 11 Dec per the 4 Dec meeting; not in leads/ or meetings/ at the 7 Dec List builder run).
 
 Log each stop here after the visit (date, business, owner met y/n, outcome, next step).
