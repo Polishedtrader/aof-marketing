@@ -27,17 +27,20 @@ List builder checked all rows 30 Nov; re-checked 1 Dec: Concept Kitchens is MAGC
 
 8 Dec re-check: still no owner for Unique Design, Old Lake, Hastings, Willow, Viison, Flow (LinkedIn, Facebook, news, award lists tried); Macleay's Scott still no surname; Mid Coast surnames still D&B only. Added Concept Design, Viison and Flow to the next table. Owner names for these Pty Ltds need a NSW licence (verify.licence.nsw.gov.au) or ASIC lookup by hand.
 
+9 Dec re-check (7th pass, new angles: owner replies, ZoomInfo, Whitepages, YP, ABN): still no owner for Unique Design, Old Lake, Hastings, Viison. Willow LEAD: ZoomInfo lists Peter Martindale as owner/manager (one aggregator only - ask for Peter, don't use the name in writing). Unique Design: two directories still say Unit 3 & 4/40 Uralla Rd and the site's Central Rd map pin is Pavy's Glass - Uralla Rd is the better bet, ring 0455 494 140 first. Hastings has traded since 1995. Added Coastal Designer Kitchens (follow-up Fri 11 Dec) to the next table.
+
 Next after their follow-ups (Macleay Valley 3 Dec, Karve 4 Dec):
 | Business | Owner | Address | Phone | Note |
 |---|---|---|---|---|
 | Macleay Valley Kitchens & Joinery | Scott (surname not found) | Lot 10-12 Queen St, South Kempsey (own site, 3 Dec; old listing 18 Zylpha Dr) | 0468 947 640 | surname still not found - ask for Scott |
 | Karve Kitchens & Joinery | Ben Pratten (director, own About page; Dave = workflow coordinator) | 67 Whitbread St, Taree | 0438 443 990 (site; directories 02 5594 1109) | filled 3 Dec |
-| Willow Joinery (follow-up Mon 7 Dec) | not found | 24 Arkwright Cres, Taree | (02) 6550 0578 (confirmed 7 Dec: site, Manning River Times, TrueLocal; Houzz 0078 is a typo) | owner still not found |
+| Willow Joinery (follow-up Mon 7 Dec) | not confirmed; lead Peter Martindale (ZoomInfo only, 9 Dec) | 24 Arkwright Cres, Taree | (02) 6550 0578 (confirmed 7 Dec: site, Manning River Times, TrueLocal; Houzz 0078 is a typo) | owner still not found |
 | Concept Design Kitchens & Joinery (follow-up Tue 8 Dec) | Tod Gribble (Managing Director, LinkedIn) | 9 Pulteney St, Taree | 02 6551 4020 | filled 8 Dec |
 | Viison Kitchens (follow-up Wed 9 Dec) | not found (staff: Helen Merchant, Taree showroom mgr) | 2/61 Muldoon St, Taree (Forster: 2/35 Breese Pde) | 02 6550 0855 (Forster 02 6555 2108) | bigger operator, ~40 staff - ask who owns it |
 | Flow Kitchens (follow-up Thu 10 Dec) | not found; site names Cath (kitchens, 0402 807 094) and Allan (0422 407 004) | 118 Manning River Dr, Taree South | (02) 6557 8100 | sister business Flow Windows and Doors |
+| Coastal Designer Kitchens (follow-up Fri 11 Dec) | Andrew and Melanie Curtis (partners; Andrew craftsman, Melanie manager - own site why.html) | 20 Old Coast Rd, Nambucca Heads | 02 6568 7808 | filled 9 Dec |
 
 ## Warm - Paul to contact
-Waiting for Paul's list of CabinetCare partners and MeasureFlow customers (now due Fri 11 Dec per the 4 Dec meeting; not in leads/ or meetings/ at the 8 Dec List builder run).
+Waiting for Paul's list of CabinetCare partners and MeasureFlow customers (now due Fri 11 Dec per the 4 Dec meeting; not in leads/ or meetings/ at the 9 Dec List builder run).
 
 Log each stop here after the visit (date, business, owner met y/n, outcome, next step).
