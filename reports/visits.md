@@ -29,6 +29,8 @@ List builder checked all rows 30 Nov; re-checked 1 Dec: Concept Kitchens is MAGC
 
 9 Dec re-check (7th pass, new angles: owner replies, ZoomInfo, Whitepages, YP, ABN): still no owner for Unique Design, Old Lake, Hastings, Viison. Willow LEAD: ZoomInfo lists Peter Martindale as owner/manager (one aggregator only - ask for Peter, don't use the name in writing). Unique Design: two directories still say Unit 3 & 4/40 Uralla Rd and the site's Central Rd map pin is Pavy's Glass - Uralla Rd is the better bet, ring 0455 494 140 first. Hastings has traded since 1995. Added Coastal Designer Kitchens (follow-up Fri 11 Dec) to the next table.
 
+10 Dec re-check (8th pass; the researchers couldn't open the businesses' own sites this run, so directories and news only): still no owner for Unique Design, Old Lake, Hastings, Viison or Flow. Willow's Peter Martindale and Mid Coast's Inwood/Shipley are still one source each, and Macleay's Scott still has no surname. New: Old Lake - Localsearch says 9 Chestnut Rd (FB says 9B). Hastings - Top4 also lists hastingskitchencompany.com.au. Viison - ZoomInfo gives a third Taree address (104 Hargraves Dr); staff Melinda Oirbans and Raphael Kunzli (designers/PMs). Macleay - bsale.com.au listing 673722 has a South Kempsey kitchen and bathroom business for sale (est 2001, owner retiring, $495k). It isn't named, so it could be Macleay Valley or CDCM - worth knowing before you walk in.
+
 Next after their follow-ups (Macleay Valley 3 Dec, Karve 4 Dec):
 | Business | Owner | Address | Phone | Note |
 |---|---|---|---|---|
