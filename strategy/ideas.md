@@ -8,6 +8,72 @@ Kept by the Strategist (Thursdays). Ranked by expected sales per hour of Paul's 
 Each: what, why (evidence + source), cost (time/money), expected result, cheap 1-2 week test, status.
 Status: new / proposed / approved / testing / worked / dropped (+ why).
 
+## Where we are (review, Thu 10 Dec 2026)
+- Still 2 sales, both from Paul's network. 0 from marketing. Owner conversations from marketing: 1 - Unique Coastal
+  Kitchens (inbound 26 Nov; Nicole sent her completed Job Roadmap 7 Dec, file not attached; no next step logged since).
+- Cold email: 17 businesses emailed 19 Nov - 10 Dec (last before the pause: Fri 11 Dec), 0 bounces, 1 no-thanks (CDCM),
+  0 interested replies, 0 clicks reported. Opens are Paul's BCC. 13 shops have had both emails.
+- The step after the emails still isn't logged: drop-in morning (approved 27 Nov) - no results; phone hour (approved
+  4 Dec, 8-9 Dec) - no results; warm list (due 4 Dec, then 11 Dec) - not in. Three approved owner-contact actions,
+  zero logged. Either they didn't happen or the results aren't reaching the chat - both cost us the same.
+- Social: real photos beat the AI image 2.4x (824 vs 342 views, same group). Packs 1-2 approved; postings not logged.
+- Live sites still unreadable from scheduled runs (fetch permission not answered).
+
+## Rank this week (expected sales per hour of Paul's time)
+1. Close Unique Coastal Kitchens (#0d, NEW - proposal A for Fri 11 Dec) - the only live owner conversation
+2. Phone hour / January ring list (#0c, approved 4 Dec - results needed)
+3. CabinetCare partners / MeasureFlow customers (#0b, approved, list still not in)
+4. Proof + referrals from the two customers (#1, approved)
+5. Follow-up v2: plain text from Paul, A/B from 18 Jan (#13, NEW - proposal B)
+6. Owner Facebook groups, real photos only (#10)
+7. Owner podcast pitch, week of 11 Jan (#12, approved)
+8. Supplier reps (#2), founding-customer offer (#3, terms still not set)
+9. Bookkeeper referral partners (#5 - evidence firmed up this week), ACFA chapter events (#6), paid ads (#2b, on hold)
+
+## Ranked backlog additions (10 Dec 2026)
+
+### 0d. Close Unique Coastal Kitchens: roadmap -> call in 7 days -> fixed price in 48 hours - NEW, PROPOSED (meeting 11 Dec)
+- What: Paul asks Nicole to resend the roadmap, walks her through it on a 30-min video call with her app before 18 Dec,
+  then sends his written proposal within 48 hours; start week of 25 Jan. Becomes the routine for every inbound.
+- Why: a completed roadmap is the strongest buying signal we have; 7 staff = Studio plan; her stack (KD Max, Xero,
+  Dropbox) is what AOF joins up. Silence since 7 Dec. Tradify's founder won his first 8 customers in 2 months by working
+  them one by one (https://ecommercenews.co.nz/story/tradify-taking-the-pain-out-of-admin-for-tradespeople).
+- Cost: ~1.5 hrs of Paul, $0. Expected: ~30-40% chance of a sale (team guess for an engaged inbound with a roadmap).
+- Test: call held by 18 Dec, proposal out by 22 Dec, decision by 22 Jan. Full copy: strategy/proposals/2026-12-11.md.
+
+### 13. Follow-up v2: plain-text note from Paul with a one-word-reply question - NEW, PROPOSED (meeting 11 Dec)
+- What: keep the logo first email; A/B the follow-up from 18 Jan - current picture follow-up vs a short plain-text note
+  ("Is your office still on job folders and the whiteboard? Reply yes and I'll ring you").
+- Why: 17 emailed, 0 clicks, 0 interested replies. Hunter (2.2M cold emails, vendor data, bounces only): HTML cold
+  emails bounced 674% more than plain text (https://hunter.io/blog/is-html-harming-your-cold-email-deliverability/).
+  We can't see Promotions-tab placement; a plain note avoids it and asks for the easiest possible reply.
+- Cost: 0 of Paul's time to run, $0. Expected: a few replies a month at 3 a day if it works.
+- Test: 30 each way by ~12 Feb; keep the winner on replies. If both get 0, change the list/offer, not the format.
+
+### 5. (UPDATE) Bookkeeper/accountant referral partners - evidence firmed up
+- Competitors court them: Tradify's partner programme pays a one-off reward per referred paying client and pitches
+  accountants on "clean data flows straight into Xero, MYOB, or QuickBooks... your time goes on advice, not chasing
+  paperwork" (https://tradifyhq.com/partner-programme); Fergus runs referral and certified partner programmes
+  (https://fergus.com/au/fergus-partner/). No figures published by either.
+- Our version (Feb): Paul asks his own accountant/bookkeeper and 2 Mid North Coast trade bookkeepers for intros, same
+  thank-you as the supplier reps. Not before January - bookkeepers are flat out at year end too.
+
+### 6. (UPDATE) ACFA / KBDi events - what's actually on
+- ACFA NSW chapter ran a free-for-members factory tour (Craftmark, South Windsor, 29 Sep 2026) with Blum, Häfele, Momo,
+  Wilson & Bradley showing - owners and suppliers in one room
+  (https://www.acfa.net.au/nsw-chapter-event-september-2026/). No ACFA events listed Dec 2026 - Apr 2027
+  (https://www.acfa.net.au/category/event/). Cabinetry.Online's "Cutting Edge" expo was free, Melbourne, Jun 2025;
+  no 2027 date (https://www.acfa.net.au/the-cutting-edge/). Watch for the 2027 chapter calendar; check membership cost
+  only if a NSW event is announced near Paul.
+- Tradify's early growth came from "attending some trade shows in Australia and... word-of-mouth referrals" (source
+  above) - supports going where owners gather, once we have a customer story to tell.
+
+### Cold email verdict (due ~11 Dec per plan.md)
+- Keep it as the warm-up, not the sales engine: 17 sends, 0 replies is within normal for cold email at this volume,
+  but 0 clicks says the follow-up isn't pulling. Change the follow-up (#13), not the first email.
+- The 3-a-day restart on 18 Jan only pays if Paul rings each owner after the follow-up (~15 calls a week). If the
+  phone hour didn't happen, 3 a day just triples the number of warmed-up owners nobody rings.
+
 ## Where we are (review, Thu 3 Dec 2026)
 - Still 2 sales, both from Paul's network. 0 from marketing. Owner conversations from marketing: 1 (Unique Coastal
   Kitchens, inbound form 26 Nov, Paul spoke to her 27 Nov; next step not logged).

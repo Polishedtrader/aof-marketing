@@ -3,7 +3,7 @@
 
 # 90-day marketing plan
 
-Kept by the Strategist. Version 3, 3 Dec 2026 (v2 26 Nov, v1 25 Nov). Covers 25 Nov 2026 - 28 Feb 2027.
+Kept by the Strategist. Version 4, 10 Dec 2026 (v3 3 Dec, v2 26 Nov, v1 25 Nov). Covers 25 Nov 2026 - 28 Feb 2027.
 
 ## Goal
 3 new signed builds by 28 Feb 2027 (5 in total), from 15+ face-to-face owner conversations.
@@ -18,6 +18,8 @@ numbers from `reports/visits.md` as soon as there are 10 visits.
   is in front of the owner.
 
 ## Channels, in priority order
+00. **Close the live inbound** (Unique Coastal Kitchens): roadmap -> video call by 18 Dec -> fixed price in 48 hours
+   (proposal A, 11 Dec). Then the same routine for every inbound and every sit-down.
 0. **Ring every owner after their follow-up** to book a sit-down (from 8 Dec; weekly list from 18 Jan).
 1. **Warm introductions**: referrals from the two existing customers (Paul asks them himself), CabinetCare partners
    and MeasureFlow customers (Paul contacts them himself), and supplier reps. Highest sales per hour.
@@ -30,6 +32,16 @@ numbers from `reports/visits.md` as soon as there are 10 visits.
    with no owner conversations. Needs Paul's approval and his card. See ideas.md #2b.
 7. Later (Feb+): trade bookkeepers/accountants, ACFA, trade media story, a local demo night.
 
+## Changes in v4 (10 Dec 2026)
+- Top priority before the break is closing Unique Coastal Kitchens - the one owner conversation we have, with a
+  completed roadmap (proposal A, 11 Dec).
+- Cold email verdict (after 17 sends): keep as the warm-up; change the follow-up. A/B a plain-text note from Paul vs the
+  current follow-up from 18 Jan (proposal B, 11 Dec). First email unchanged.
+- 3 a day from 18 Jan depends on the ring list: if the 8-9 Dec phone hour didn't happen, book Paul a 2-hour ring
+  block on Tue 19 Jan and every Tuesday after.
+- Pace: owner conversations from marketing = 1 of 15 needed by 28 Feb. Sales from marketing = 0 of 3.
+- Bookkeeper referrals moved up for Feb (competitors run accountant partner programmes); ACFA has no events listed to Apr.
+
 ## Changes in v3 (3 Dec 2026)
 - Step after the follow-up is now a PHONE CALL to book a sit-down (proposal A, 4 Dec), not a cold drop-in: 0 visits
   happened in 2 weeks. Drop-ins/visits are for booked sit-downs.
@@ -41,6 +53,8 @@ numbers from `reports/visits.md` as soon as there are 10 visits.
   on 18 Jan - 28 Feb: ~6 weeks x ~3 conversations a week.
 
 ## This month's focus (Dec 2026)
+- NEW 10 Dec: Unique Coastal - resend roadmap, video call by Fri 18 Dec, proposal by Tue 22 Dec (proposal A, 11 Dec).
+- NEW 10 Dec: phone-hour results and warm list - both still not logged; they decide the January ring routine.
 - NEW 3 Dec: "Book January now" phone hour, 8-9 Dec, 11 owners (proposal A, 4 Dec).
 - NEW 26 Nov: start the visits. One Port Macquarie drop-in morning before 4 Dec for the 6 shops already emailed
   (proposal A, 27 Nov), then a weekly drop-in list by town as each shop gets its follow-up. Visits logged so far: 0.
