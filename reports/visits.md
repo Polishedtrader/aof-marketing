@@ -31,6 +31,8 @@ List builder checked all rows 30 Nov; re-checked 1 Dec: Concept Kitchens is MAGC
 
 10 Dec re-check (8th pass; the researchers couldn't open the businesses' own sites this run, so directories and news only): still no owner for Unique Design, Old Lake, Hastings, Viison or Flow. Willow's Peter Martindale and Mid Coast's Inwood/Shipley are still one source each, and Macleay's Scott still has no surname. New: Old Lake - Localsearch says 9 Chestnut Rd (FB says 9B). Hastings - Top4 also lists hastingskitchencompany.com.au. Viison - ZoomInfo gives a third Taree address (104 Hargraves Dr); staff Melinda Oirbans and Raphael Kunzli (designers/PMs). Macleay - bsale.com.au listing 673722 has a South Kempsey kitchen and bathroom business for sale (est 2001, owner retiring, $495k). It isn't named, so it could be Macleay Valley or CDCM - worth knowing before you walk in.
 
+11 Dec re-check (9th pass; own sites and ABN Lookup blocked again, directories/news only): still no owner for Unique Design, Old Lake, Hastings, Viison, Flow; Willow's Peter Martindale, Mid Coast's Inwood/Shipley still one source each; Macleay's Scott still no surname. New: Hastings - Top4 lists hastingskitchencompany.com.au and info@hastingskitchencompany.com.au (we emailed sales@hastingskitchens.com.au). Old Lake - Localsearch: family owned since 1971. Coffs Joinery's info@ now confirmed on its own site (ready for 18 Jan); Nu Era's info@ still unconfirmed. These owners now need a by-hand NSW licence or ASIC lookup - the List builder can't reach either.
+
 Next after their follow-ups (Macleay Valley 3 Dec, Karve 4 Dec):
 | Business | Owner | Address | Phone | Note |
 |---|---|---|---|---|
@@ -43,6 +45,6 @@ Next after their follow-ups (Macleay Valley 3 Dec, Karve 4 Dec):
 | Coastal Designer Kitchens (follow-up Fri 11 Dec) | Andrew and Melanie Curtis (partners; Andrew craftsman, Melanie manager - own site why.html) | 20 Old Coast Rd, Nambucca Heads | 02 6568 7808 | filled 9 Dec |
 
 ## Warm - Paul to contact
-Waiting for Paul's list of CabinetCare partners and MeasureFlow customers (now due Fri 11 Dec per the 4 Dec meeting; not in leads/ or meetings/ at the 9 Dec List builder run).
+Waiting for Paul's list of CabinetCare partners and MeasureFlow customers (due Fri 11 Dec per the 4 Dec meeting; still not in leads/ or meetings/ at the 11 Dec List builder run).
 
 Log each stop here after the visit (date, business, owner met y/n, outcome, next step).
