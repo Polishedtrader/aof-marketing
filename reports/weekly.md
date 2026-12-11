@@ -2,6 +2,17 @@
 
 Newest first.
 
+## Week ending Fri 11 Dec 2026
+Doc: https://claude.ai/artifact/HhMho2wkonVLdNtFgo9epL (PDF in meetings/AOF-sales-meeting-2026-12-11.pdf)
+- Headline: 18 emailed, 0 clicks, 0 replies; Unique Coastal (the one live owner) has had no reply since her 7 Dec roadmap - close her before Christmas, and ring the 14 owners 14-16 Dec.
+- This week: 5 first emails (Flow, Coastal Designer, Coffs Harbour Kitchens, G & A, Coffs Joinery), 5 follow-ups delivered (Willow, Concept Design, Viison, Flow, Coastal Designer), 3 follow-ups held for 18 Jan, 0 clicks, 0 replies, 0 bounces, 0 no-thanks, 0 skipped (Nu Era held). Subject test A 5 / B 4, no difference.
+- All-time: 18 emailed, 18 delivered, 14 follow-ups delivered, 0 clicked, 0 bounced, 1 no-thanks (CDCM), 1 skipped (Bago). Visits 0 logged, owners met 0, demos 0, sales from marketing 0 (2 total, both Paul's network).
+- Queue: 308 queued, 277 with a logo, 242 with a logo and not Low (~16 weeks at 3 a day from 18 Jan).
+- All 6 department reports in; all 7 tasks ran. Corrections: Email said 13 follow-ups/4 this week (14/5); Inbox said 19 emailed, 28 sends (18, 32); Lead research said ~50 weeks at 5 a week (~16 weeks at 3 a day) and re-asked Designer Living (settled 4 Dec: chain, last).
+- Last week's actions: phone hour, drop-in, warm list, Joinery Business Hub, website access - none logged; one FB post went up (comment 7 Dec); podcast pitch on track (7 Jan); Google Ads due 18 Dec.
+- Up for sign-off: Proposal A close Unique Coastal; Proposal B plain-text follow-up A/B from 18 Jan; social pack 3; ring 14 owners 14-16 Dec; carried: warm list, website access, drop-in result.
+- PDF: Resend upload host blocked from the cloud; emailed without attachment (PDF in repo, doc link has everything).
+
 ## Week ending Fri 4 Dec 2026
 Doc: https://claude.ai/artifact/EBgcNYD1x6SYEsvNrEx7SS (PDF in meetings/AOF-sales-meeting-2026-12-04.pdf)
 - Headline: 13 businesses emailed, 0 clicks, 0 replies, 0 visits - the gap is the step after the emails; ring the 11 owners Tue 8 / Wed 9 Dec to book January sit-downs.
