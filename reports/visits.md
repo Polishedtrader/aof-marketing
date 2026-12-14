@@ -13,7 +13,7 @@ Newest first: date, business, owner met (y/n), outcome, next step.
 | 3 | DMB Kitchens | Brad and Alyce Lewis (Brad director) | 1/11 Karungi Cres, Port Macquarie | 02 6581 5558 (Brad 0411 172 179, Alyce 0428 721 581) | https://officeflow.measureflow.com.au/preview/apps/?n=DMB%20Kitchens&s=dmbkitchens.com.au&l=https%3A%2F%2Firp.cdn-website.com%2F0d1351f4%2Fdms3rep%2Fmulti%2Fopt%2F553-1920w.png&c=Brad%20and%20Alyce | both emails |
 | 4 | Concept Kitchens | Jim Maggs and Jarrad Mascord (directors of Magcord, which bought Concept Kitchens in 2018 - magcord.com.au/team; showroom staff Jason, Steph, Vicki) | 3/175 Lake Rd, Port Macquarie | 02 6581 3544 | https://officeflow.measureflow.com.au/preview/apps/?n=Concept%20Kitchens&s=concept-kitchens.com.au&l=https%3A%2F%2Firp.cdn-website.com%2F0694a77f%2Fdms3rep%2Fmulti%2Fopt%2FConcep%2BKitchen-205w.png | both emails |
 | 5 | Unique Design Kitchens & Joinery | not found | CHECK: site now says 6/25 Central Rd, Port Macquarie (directories still say Unit 3 & 4, 40 Uralla Rd) | 0455 494 140 (also 0447 348 936) | https://officeflow.measureflow.com.au/preview/apps/?n=Unique%20Design%20Kitchens%20%26%20Joinery&s=uniquedesignkitchens.com.au&l=https%3A%2F%2Fimages.squarespace-cdn.com%2Fcontent%2Fv1%2F69f83e62dba1fd7cf65c4868%2Fbc0d71ad-4f7a-433c-bcdf-86330aec6756%2FUDK%2BLogo.png%3Fformat%3D1500w | both emails |
-| 6 | Old Lake Joinery | not found (family owned) | 9B Chestnut Rd, Port Macquarie | 02 6581 1440 | https://officeflow.measureflow.com.au/preview/apps/?n=Old%20Lake%20Joinery&s=oldlakejoinery.com.au&l=https%3A%2F%2Foldlakejoinery.com.au%2Fwp-content%2Fuploads%2F2022%2F09%2FOldLakeJoinery_logo.svg | follow-up went 27 Nov |
+| 6 | Old Lake Joinery | lead: David Nosworthy (D&B key principal of Melbom Pty Ltd t/a Old Lake Joinery, 15 Dec - one source, ask for David) | 9B Chestnut Rd, Port Macquarie | 02 6581 1440 | https://officeflow.measureflow.com.au/preview/apps/?n=Old%20Lake%20Joinery&s=oldlakejoinery.com.au&l=https%3A%2F%2Foldlakejoinery.com.au%2Fwp-content%2Fuploads%2F2022%2F09%2FOldLakeJoinery_logo.svg | follow-up went 27 Nov |
 | + | Hastings Kitchens (Wauchope, after 1 Dec follow-up) | not found (Hastings Kitchen Company Pty Ltd; open Mon-Fri 9-5) | 202 High St, Wauchope | 02 6586 4545 | see contacts.csv | opened first email |
 
 List builder checked all rows 30 Nov; re-checked 1 Dec: Concept Kitchens is MAGCORD PTY LTD (ABN 41 629 304 356) - an ASIC extract would name the director; Mid Coast Kitchens unconfirmed lead "A.L Inwood & D.J Shipley" (D&B) - ask before using surnames; no owner found for Unique Design, Old Lake or Hastings. Mid Coast Kitchens hours: Mon-Thu 8-4, Fri 8-1:30.
@@ -35,6 +35,8 @@ List builder checked all rows 30 Nov; re-checked 1 Dec: Concept Kitchens is MAGC
 
 14 Dec re-check (10th pass; own sites, image hosts and ABN Lookup still blocked to the researchers, directories/news only): nothing new for the visit list - still no owner for Unique Design, Old Lake, Hastings, Viison or Flow; Willow's Peter Martindale and Mid Coast's Inwood/Shipley still one source each; Macleay's Scott still no surname. Further searching won't move these - only a by-hand NSW licence (verify.licence.nsw.gov.au) or ASIC lookup will.
 
+15 Dec re-check (11th pass, new angle: Dun & Bradstreet company pages, which name a 'key principal'): Old Lake LEAD - D&B lists Melbom Pty Ltd trading as Old Lake Joinery, key principal David John Nosworthy (one source - ask for David; D&B phone 6581 1445, site 6581 1440). G & A Cabinets OWNER - D&B: Ryamac Joinery Pty Ltd trading as G & A Cabinets (NSW), 14 O'Keefe Dr, key principal Michael Watt; fits Whitepages 'Michael' and YP's LinkedIn michael-watt. CDCM - YP and Cylex name founder Drew Wight; phone (02) 6562 1447, 91 South St. Coffs Joinery - a review calls Billy 'the owner' (no surname). Still no owner for Unique Design, Hastings, Viison, Flow; Macleay's Scott still no surname; Willow and Mid Coast leads still one source each.
+
 Next after their follow-ups (Macleay Valley 3 Dec, Karve 4 Dec):
 | Business | Owner | Address | Phone | Note |
 |---|---|---|---|---|
@@ -45,8 +47,12 @@ Next after their follow-ups (Macleay Valley 3 Dec, Karve 4 Dec):
 | Viison Kitchens (follow-up Wed 9 Dec) | not found (staff: Helen Merchant, Taree showroom mgr) | 2/61 Muldoon St, Taree (Forster: 2/35 Breese Pde) | 02 6550 0855 (Forster 02 6555 2108) | bigger operator, ~40 staff - ask who owns it |
 | Flow Kitchens (follow-up Thu 10 Dec) | not found; site names Cath (kitchens, 0402 807 094) and Allan (0422 407 004) | 118 Manning River Dr, Taree South | (02) 6557 8100 | sister business Flow Windows and Doors |
 | Coastal Designer Kitchens (follow-up Fri 11 Dec) | Andrew and Melanie Curtis (partners; Andrew craftsman, Melanie manager - own site why.html) | 20 Old Coast Rd, Nambucca Heads | 02 6568 7808 | filled 9 Dec |
+| CDCM Kitchens and Bathrooms (both emails; follow-up went 2 Dec) | Drew Wight (founder, YP/Cylex) and Trudi | 91 South St, South Kempsey | (02) 6562 1447 | filled 15 Dec; Mon-Thu 9-4, Fri 9-2 |
+| Coffs Harbour Kitchens (follow-up held to Mon 18 Jan) | Daniel De Nardis (owner, Localsearch) | Unit 5, 7 Collison Pl, North Boambee Valley | (02) 6651 6688 | after 18 Jan |
+| G & A Cabinets (follow-up held to Mon 18 Jan) | Michael Watt (D&B key principal of Ryamac Joinery t/a G & A Cabinets, + Whitepages) | 14 O'Keefe Dr, Coffs Harbour | (02) 6652 8836 (mob 0410 748 889, Whitepages) | after 18 Jan; filled 15 Dec |
+| Coffs Joinery (follow-up held to Mon 18 Jan) | Billy (owner per reviews; surname not found) | 1/11 Wingara Dr, Coffs Harbour | 0423 016 857 / (02) 6652 3909 | after 18 Jan |
 
 ## Warm - Paul to contact
-Waiting for Paul's list of CabinetCare partners and MeasureFlow customers (due Fri 11 Dec per the 4 Dec meeting; still not in leads/ or meetings/ at the 14 Dec List builder run).
+Waiting for Paul's list of CabinetCare partners and MeasureFlow customers (due Fri 11 Dec per the 4 Dec meeting; still not in leads/ or meetings/ at the 15 Dec List builder run).
 
 Log each stop here after the visit (date, business, owner met y/n, outcome, next step).
