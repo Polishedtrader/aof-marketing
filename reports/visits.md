@@ -39,6 +39,8 @@ List builder checked all rows 30 Nov; re-checked 1 Dec: Concept Kitchens is MAGC
 
 16 Dec re-check (12th pass; new angles: licence/ASIC aggregators, awards, HOMAG/Trends case studies, review replies): nothing new for the drop-in owners - Unique Design, Hastings, Viison, Flow still no owner; Willow (Peter Martindale), Mid Coast (Inwood/Shipley) and Old Lake (David Nosworthy) still one source each; Macleay's Scott and Coffs Joinery's Billy still no surname. Platinum KB's site is platinumkitchensandbathrooms.com.au (lead Grant, Tomedia only). Unique Design's own site still says 6/25 Central Rd. Licence numbers to look up by hand at verify.licence.nsw.gov.au: Hastings 312901C, Mid Coast 373197C, Flow 327914C, Platinum 362605C / 274603C.
 
+17 Dec (13th pass skipped for the drop-in owners - no new angles left; this run worked the queue instead): nothing new for the visit list. Unique Design, Hastings, Viison, Flow still need a by-hand NSW licence (verify.licence.nsw.gov.au) or ASIC lookup. Warm list: still no CabinetCare/MeasureFlow list in leads/ or meetings/.
+
 Next after their follow-ups (Macleay Valley 3 Dec, Karve 4 Dec):
 | Business | Owner | Address | Phone | Note |
 |---|---|---|---|---|
@@ -55,6 +57,6 @@ Next after their follow-ups (Macleay Valley 3 Dec, Karve 4 Dec):
 | Coffs Joinery (follow-up held to Mon 18 Jan) | Billy (owner per reviews; surname not found) | 1/11 Wingara Dr, Coffs Harbour | 0423 016 857 / (02) 6652 3909 | after 18 Jan |
 
 ## Warm - Paul to contact
-Waiting for Paul's list of CabinetCare partners and MeasureFlow customers (due Fri 11 Dec per the 4 Dec meeting; still not in leads/ or meetings/ at the 16 Dec List builder run).
+Waiting for Paul's list of CabinetCare partners and MeasureFlow customers (due Fri 11 Dec per the 4 Dec meeting; still not in leads/ or meetings/ at the 17 Dec List builder run).
 
 Log each stop here after the visit (date, business, owner met y/n, outcome, next step).
