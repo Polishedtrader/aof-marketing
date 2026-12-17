@@ -411,3 +411,7 @@ Dropped this week: owner Facebook groups (#10).
   really in our market.
 - Our angle vs all of them: built by a kitchen owner, in the business's own name, around how that shop already
   works; customer and installer apps with their logo. Weak spot: one-off price vs a monthly subscription.
+
+## 17 Dec 2026 - Practice quote follow-up (DRAFT, for Paul's sign-off)
+- Follow-up email with the business's own practice quote link (their logo on the letterhead, watermarked, nothing saved). Mock-up: campaign/drafts/followup-practice-quote-coffs-joinery.html; emailed to Paul 17 Dec (Resend 01a28239-49a0-7257-bd79-e76ad32f4335).
+- Links: reports/practice-quote-links.md (campaign/practice_links.py). Opens not tracked until the MeasureFlow CRM short link is built.
