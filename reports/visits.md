@@ -41,6 +41,8 @@ List builder checked all rows 30 Nov; re-checked 1 Dec: Concept Kitchens is MAGC
 
 17 Dec (13th pass skipped for the drop-in owners - no new angles left; this run worked the queue instead): nothing new for the visit list. Unique Design, Hastings, Viison, Flow still need a by-hand NSW licence (verify.licence.nsw.gov.au) or ASIC lookup. Warm list: still no CabinetCare/MeasureFlow list in leads/ or meetings/.
 
+18 Dec: Unique Design 14th pass (Facebook, Instagram, Houzz, Seek/Indeed, Port News) - owner still not found; Uralla Rd (Unit 3 & 4, 40 Uralla Rd) still the likelier address - ring 0455 494 140 first. Other visit-list gaps unchanged (Old Lake, Hastings, Willow, Viison, Flow, Mid Coast surnames, Macleay's Scott, Coffs Joinery's Billy). Warm list: still not in leads/ or meetings/.
+
 Next after their follow-ups (Macleay Valley 3 Dec, Karve 4 Dec):
 | Business | Owner | Address | Phone | Note |
 |---|---|---|---|---|
@@ -57,6 +59,6 @@ Next after their follow-ups (Macleay Valley 3 Dec, Karve 4 Dec):
 | Coffs Joinery (follow-up held to Mon 18 Jan) | Billy (owner per reviews; surname not found) | 1/11 Wingara Dr, Coffs Harbour | 0423 016 857 / (02) 6652 3909 | after 18 Jan |
 
 ## Warm - Paul to contact
-Waiting for Paul's list of CabinetCare partners and MeasureFlow customers (due Fri 11 Dec per the 4 Dec meeting; still not in leads/ or meetings/ at the 17 Dec List builder run).
+Waiting for Paul's list of CabinetCare partners and MeasureFlow customers (due Fri 11 Dec per the 4 Dec meeting; still not in leads/ or meetings/ at the 18 Dec List builder run).
 
 Log each stop here after the visit (date, business, owner met y/n, outcome, next step).
