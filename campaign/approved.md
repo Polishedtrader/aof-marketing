@@ -29,5 +29,5 @@ Newest first: date approved, what, where the copy is, start date.
 - Rule for the team: before any pause or change in volume starts, tell Paul the day before ("last send tomorrow").
 
 ## 17 Dec 2026 - Practice-quote follow-up (layout approved by Paul, test v3)
-- Paul: "That's our follow up to send out after." Layout: their quote on their own letterhead (real screenshot, their logo) at the very top, then the short intro, the form screenshot, and one button to their practice quote link.
+- Paul: "That's our follow up to send out after" / "Follows the first two emails" = a THIRD email, after the first email and the existing follow-up (default: 3 working days after the follow-up, 8:30am). Applies to the businesses already emailed once it is live. Layout: their quote on their own letterhead (real screenshot, their logo) at the very top, then the short intro, the form screenshot, and one button to their practice quote link.
 - Not live yet: it needs the per-business letterhead picture from officeflow (brief: strategy/briefs/2026-12-17-email-art-quote-letterhead.md, for the Service Graph Ai chat).
