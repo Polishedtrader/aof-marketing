@@ -27,3 +27,7 @@ Newest first: date approved, what, where the copy is, start date.
 ## 17 Dec 2026 - Christmas pause confirmed (Paul)
 - Paul didn't know the last send was 11 Dec. Asked: restart next week or hold? Paul: "Jan". Pause holds; first emails restart Mon 18 Jan 2027 at 3 a day.
 - Rule for the team: before any pause or change in volume starts, tell Paul the day before ("last send tomorrow").
+
+## 17 Dec 2026 - Practice-quote follow-up (layout approved by Paul, test v3)
+- Paul: "That's our follow up to send out after." Layout: their quote on their own letterhead (real screenshot, their logo) at the very top, then the short intro, the form screenshot, and one button to their practice quote link.
+- Not live yet: it needs the per-business letterhead picture from officeflow (brief: strategy/briefs/2026-12-17-email-art-quote-letterhead.md, for the Service Graph Ai chat).
