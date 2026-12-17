@@ -8,6 +8,64 @@ Kept by the Strategist (Thursdays). Ranked by expected sales per hour of Paul's 
 Each: what, why (evidence + source), cost (time/money), expected result, cheap 1-2 week test, status.
 Status: new / proposed / approved / testing / worked / dropped (+ why).
 
+## Where we are (review, Thu 17 Dec 2026)
+- Still 2 sales, both Paul's network; 0 from marketing. Owner conversations from marketing: 1 (Unique Coastal) -
+  no step logged since her 7 Dec roadmap. The 11 Dec decisions (A close Unique Coastal, B plain-text follow-up) aren't
+  logged either: the minutes say "waiting on Paul's replies".
+- Cold email: 19 sends to 18 businesses, 0 clicks, 0 interested replies, 1 no-thanks, 0 bounces. Paused 14 Dec -
+  15 Jan; 3 follow-ups held for 18 Jan. Queue: 277 with a logo (~16 weeks at 3 a day).
+- Owner contact after the emails: drop-in (27 Nov), phone hour (4 Dec), ring 14 owners (11 Dec), warm list - none
+  logged. Five weeks running. This is the bottleneck, not ideas.
+- Social: pack 4 ready for January; no postings logged since 7 Dec; one owner question (CMA, 7 Dec) not yet answered.
+- Live sites still unreadable from scheduled runs (ecosystem, officeflow, cabinetcare, measureflow all blocked again).
+- Events: the ACFA/KBDi Trade Expo (Melbourne, 26 Mar 2026) and the Kitchen+Bath Show Sydney (ICC, 11-13 Jun 2026,
+  trade days free with ACFA code) are past; no 2027 dates published yet
+  (https://www.acfa.net.au/the-kitchenbath-show-sydney-2026/). Watch for a June 2027 Sydney date.
+
+## Rank this week (expected sales per hour of Paul's time)
+1. Close Unique Coastal Kitchens (#0d) - still the only live owner; needs a yes/no on the 11 Dec proposal
+2. Ring list from 18 Jan (#0c) - the step that isn't happening; everything below depends on it
+3. "Founding three" offer for January (#3, CHANGED - proposal A, 18 Dec) - gives the calls a reason to act now
+4. CabinetCare partners / MeasureFlow customers (#0b, list still not in)
+5. Planit Australia / Cabinet Vision partner intro (#14, NEW - proposal B, 18 Dec)
+6. Follow-up v2 plain text (#13, awaiting decision)
+7. Proof + referrals from the two customers (#1)
+8. Owner Facebook groups, real photos (#10); podcast pitch (#12, draft due 7 Jan)
+9. Supplier reps (#2), bookkeepers (#5, Feb), trade shows (#6, watch for 2027 dates), paid ads (#2b, on hold)
+
+## Ranked backlog additions (17 Dec 2026)
+
+### 3. (CHANGED) "Founding three": written January offer that answers cost and paper fear - PROPOSED (meeting 18 Dec)
+- What: 3 places, sign by 26 Feb 2027: fixed price in 48 hours from their roadmap with running costs listed; four
+  payment stages framed as "you see it working before most of the money moves"; paper runs alongside for 30 days;
+  on-site training; one perk (3 months' support included OR support price locked 2 years); in return a 60-sec video
+  + an intro. Full copy: strategy/proposals/2026-12-18.md.
+- Why: small businesses' top software regret is "a higher than expected total cost of ownership" (Capterra, 3,484
+  businesses incl. AU, https://www.capterra.com/resources/tech-trends-purchase-regret-by-business-size). Jobman sells
+  on onboarding ("up and running in a couple of weeks", "training ... 10 out of 10" - https://jobman.com.au/movies/);
+  we can beat that with on-site training and paper staying until they're ready. Founding offer approved in principle
+  27 Nov; terms never set.
+- Cost: 5 min of Paul's time; perk (a) ~$600-$1,650 per business, (b) $0 up front.
+- Expected: unknown - it helps convert sit-downs; it doesn't create them. Test: from 18 Jan, review 12 Feb (keep if
+  >= 2 fixed prices out and 1 owner deciding).
+
+### 14. Planit Australia (Cabinet Vision training partner) - owner introductions - NEW, PROPOSED (meeting 18 Dec)
+- What: Paul asks Planit for a 30-min video call in late Jan: AOF as "everything after the design" (CV file and
+  material summary into the job, -CM file to the programmer, customer app). Ask for intros; thank-you per sale.
+- Why: ACFA's "Technology Training Partner", runs "training sessions, workshops, and ongoing support" for CV users
+  (https://www.acfa.net.au/partner/planit-aus-training/), sponsors ACFA events. Its customers = owners with CNC and
+  design software and a paper office - our exact buyer. Puts Paul's "design software is a partner" rule to work.
+- Unknowns: Planit's site blocked from the cloud - size, location, existing Jobman/CabiPro ties unknown. CV does
+  pricing estimates, so never position against it.
+- Cost: 35 min of Paul, $0. Test: note in week of 18 Jan; drop if no reply after one nudge by 12 Feb. If it works,
+  repeat with one CNC dealer (Biesse/HOMAG) in March.
+
+### Killed / parked this week
+- Melbourne ACFA/KBDi Trade Expo and Kitchen+Bath Show Sydney as 2027 tests: parked until dates are published
+  (both 2026 events past). Not dropped - Sydney trade days are free and owners attend.
+- Further owner-name searching for the Port Macquarie/Taree Pty Ltds: stop. 13 passes, no new angles; only a by-hand
+  NSW licence lookup will move it (List builder's own conclusion).
+
 ## Where we are (review, Thu 10 Dec 2026)
 - Still 2 sales, both from Paul's network. 0 from marketing. Owner conversations from marketing: 1 - Unique Coastal
   Kitchens (inbound 26 Nov; Nicole sent her completed Job Roadmap 7 Dec, file not attached; no next step logged since).

@@ -3,7 +3,7 @@
 
 # 90-day marketing plan
 
-Kept by the Strategist. Version 4, 10 Dec 2026 (v3 3 Dec, v2 26 Nov, v1 25 Nov). Covers 25 Nov 2026 - 28 Feb 2027.
+Kept by the Strategist. Version 5, 17 Dec 2026 (v4 10 Dec, v3 3 Dec, v2 26 Nov, v1 25 Nov). Covers 25 Nov 2026 - 28 Feb 2027.
 
 ## Goal
 3 new signed builds by 28 Feb 2027 (5 in total), from 15+ face-to-face owner conversations.
@@ -20,6 +20,7 @@ numbers from `reports/visits.md` as soon as there are 10 visits.
 ## Channels, in priority order
 00. **Close the live inbound** (Unique Coastal Kitchens): roadmap -> video call by 18 Dec -> fixed price in 48 hours
    (proposal A, 11 Dec). Then the same routine for every inbound and every sit-down.
+   From 18 Jan every call and sit-down carries the "Founding three" offer, if approved (proposal A, 18 Dec).
 0. **Ring every owner after their follow-up** to book a sit-down (from 8 Dec; weekly list from 18 Jan).
 1. **Warm introductions**: referrals from the two existing customers (Paul asks them himself), CabinetCare partners
    and MeasureFlow customers (Paul contacts them himself), and supplier reps. Highest sales per hour.
@@ -30,7 +31,21 @@ numbers from `reports/visits.md` as soon as there are 10 visits.
 6. **Paid ads to owners (test) - ON HOLD (Paul, 27 Nov)**: was from 12 Jan, 4 weeks, capped at about $1,200 across LinkedIn (our own company list,
    owner titles), Meta (retargeting demo visitors) and Google Search (exact phrases). Kill rule: stop if $600 is spent
    with no owner conversations. Needs Paul's approval and his card. See ideas.md #2b.
-7. Later (Feb+): trade bookkeepers/accountants, ACFA, trade media story, a local demo night.
+7. Partners who already train/serve owners: Planit Australia (Cabinet Vision training partner) from late Jan
+   (proposal B, 18 Dec); a CNC dealer in March if that works.
+8. Later (Feb+): trade bookkeepers/accountants, ACFA (watch for 2027 dates; Kitchen+Bath Show Sydney was June),
+   trade media story, a local demo night.
+
+## Changes in v5 (17 Dec 2026)
+- The bottleneck is the step after the emails, five weeks running: no drop-in, phone hour, ring list or warm list
+  results logged, and no decision logged on the 11 Dec proposals. Nothing in this plan works until Paul is talking to
+  owners. January has one job: ~15 ring calls a week -> ~3 sit-downs a week.
+- Give those conversations a reason to decide now: "Founding three" offer, sign by 26 Feb (proposal A, 18 Dec).
+  It uses what Paul already does (fixed price from the roadmap, staged payments, on-site training) as written promises.
+- First partner test: Planit Australia (Cabinet Vision training partner) - owners with CNC and a paper office.
+- Pace: owner conversations from marketing 1 of 15; sales 0 of 3. With Dec gone, the goal rests on 18 Jan - 28 Feb:
+  6 weeks x 3 sit-downs = 18 conversations -> ~3 sales at 1 in 5 (guess). Any slip means the goal moves to March.
+- If Unique Coastal is lost or silent by 22 Jan, say so and park her; don't carry her forward on hope.
 
 ## Changes in v4 (10 Dec 2026)
 - Top priority before the break is closing Unique Coastal Kitchens - the one owner conversation we have, with a
@@ -52,7 +67,10 @@ numbers from `reports/visits.md` as soon as there are 10 visits.
 - Pace check: 0 owner conversations from marketing in Dec so far vs 15 needed by 28 Feb. Most of the goal now rests
   on 18 Jan - 28 Feb: ~6 weeks x ~3 conversations a week.
 
-## This month's focus (Dec 2026)
+## This month's focus (Dec 2026 - Jan 2027)
+- NEW 17 Dec: Paul sets founding terms and his Feb-Apr build capacity before 18 Jan; offer sheet ready 14 Jan.
+- NEW 17 Dec: 18 Jan restart - 3 sends a day, 3 held follow-ups, Paul's first ring list Tue 19 Jan.
+- NEW 17 Dec: podcast pitch draft by 7 Jan; Planit note week of 18 Jan (if approved).
 - NEW 10 Dec: Unique Coastal - resend roadmap, video call by Fri 18 Dec, proposal by Tue 22 Dec (proposal A, 11 Dec).
 - NEW 10 Dec: phone-hour results and warm list - both still not logged; they decide the January ring routine.
 - NEW 3 Dec: "Book January now" phone hour, 8-9 Dec, 11 owners (proposal A, 4 Dec).

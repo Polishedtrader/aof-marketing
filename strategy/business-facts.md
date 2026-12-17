@@ -109,6 +109,7 @@ What the team knows about the business, and what it still needs from Paul. Updat
   Decision (Paul, 1 Dec 2026): 3 a day from 18 Jan 2027; 1 a day until the Christmas pause (owners have had enough before Christmas).
 
 ## Still needed from Paul (most useful first)
+1. (17 Dec) How many builds Paul can take on Feb-Apr 2027 - sets the founding places (proposal A, 18 Dec).
 2. The two customers: who, what they bought, results so far, and whether we may name them or ask for a quote.
 3. Warm lists: how many CabinetCare partners and MeasureFlow Measure/Render/Studio customers there are, and
    whether we may approach them about AI Office Flow.
