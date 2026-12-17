@@ -23,3 +23,7 @@ Newest first: date approved, what, where the copy is, start date.
 - 27 Nov 2026 - Proposals 1 (customer proof + intros, Paul asks), 2 (two supplier reps, Paul's coffees, thank-you per sale), 3 (paid ads 4-week capped test from 12 Jan, max $1,200) and a founding-customer offer for January (terms from Paul) - approved in principle; see `strategy/proposals/2026-11-27.md`.
 - 19 Nov 2026 - First email (customer + installer apps with their logo, TEST 6 design) - `campaign/emails/`, built by `campaign/build_apps.py` - running.
 - 18 Nov 2026 - Follow-up, one only, 3 working days later at 8:30am Sydney - built by `campaign/followup.py` - running.
+
+## 17 Dec 2026 - Christmas pause confirmed (Paul)
+- Paul didn't know the last send was 11 Dec. Asked: restart next week or hold? Paul: "Jan". Pause holds; first emails restart Mon 18 Jan 2027 at 3 a day.
+- Rule for the team: before any pause or change in volume starts, tell Paul the day before ("last send tomorrow").
