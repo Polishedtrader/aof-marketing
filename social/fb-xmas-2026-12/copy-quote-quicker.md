@@ -1,6 +1,6 @@
 # Cabinet makers post: "Quote quicker. Your all-in-one system." (19 Dec 2026)
 Image: quote-quicker-all-in-one-1080x1350.png
-Link: https://crm.measureflow.com.au/try?utm_source=facebook&utm_campaign=cabinet-makers (once /try is live; until then https://officeflow.measureflow.com.au/quote/?try=standard)
+Link: https://crm.measureflow.com.au/try?utm_source=facebook&utm_campaign=cabinet-makers (LIVE, checked 19 Dec)
 
 Quoting a kitchen shouldn't take your whole evening.
 

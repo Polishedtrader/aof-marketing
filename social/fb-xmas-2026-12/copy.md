@@ -3,7 +3,7 @@
 Image: end-of-year-break-1080x1350.png (real screenshots of the quote form and printed quote).
 
 Ad link (Paul, 19 Dec): https://crm.measureflow.com.au/try?utm_source=facebook&utm_campaign=cabinet-makers
-STATUS: use only once the /try mobile-code page is live (being built in MeasureFlow CRM). Until then: https://officeflow.measureflow.com.au/quote/?try=standard
+STATUS: LIVE - checked 19 Dec 2026, page loads with the sign-up form.
 
 ## Caption
 Time for a well-earned break. 🎄
