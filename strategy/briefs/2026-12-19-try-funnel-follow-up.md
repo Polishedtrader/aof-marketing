@@ -9,17 +9,21 @@ The `/try` practice quote went live on 19 Dec. The first lead came in an hour af
 
 The CRM already captures the lead, alerts Paul and sets a call reminder. What's missing is everything after that: the prospect hears nothing until Paul gets to them. This brief closes the gap so every unlock moves towards a booked call:
 
-**Ad or post → /try unlock → automatic text → Paul's call → booked demo → proposal → sale**
+**Ad or post → /try unlock → 2 days to test it → automatic text → Paul's call → booked demo → proposal → sale**
 
-## 1. Automatic text to the prospect, 5 minutes after unlock
+## 1. Automatic text to the prospect, 2 days after unlock
+
+**Paul, 19 Dec 2026:** give them about 2 days to try the quote form before the first message.
+
+- **When:** 2 days after the first unlock, at about 9:30am their local time. If that lands on a weekend or a public holiday, send on the next working day.
 
 - **Who gets it:** only people who ticked "MeasureFlow can contact me" (everyone who unlocks has), and only on their first unlock.
 - **From:** the same sender as the code text. It must accept replies, and replies go to Paul (forward as a text and a bell alert).
 - **Wording** (draft; Paul signs off before it goes live):
 
-> Hi {first name}, Paul from MeasureFlow. Thanks for trying the quote form. I ran a kitchen business for 25+ years and built this to get quoting off my evenings. Want to see it set up with {business}'s own door styles and prices? Reply with a good time, or book 15 min here: {booking link}. Reply STOP to opt out.
+> Hi {first name}, Paul from MeasureFlow. Hope you've had a chance to try the quote form. I ran a kitchen business for 25+ years and built this to get quoting off my evenings. Want to see it set up with {business}'s own door styles and prices? Reply with a good time, or book 15 min here: {booking link}. Reply STOP to opt out.
 
-- **Quiet hours:** only send 7am–7pm in the prospect's local time. Work it out from the mobile or the state if known; Queensland has no daylight saving. Outside those hours, send at 7:30am next day.
+- **Quiet hours:** only send 7am–7pm in the prospect's local time. Work it out from the state if known; Queensland has no daylight saving.
 
 ## 2. Booking link
 
@@ -29,9 +33,9 @@ The CRM already captures the lead, alerts Paul and sets a call reminder. What's 
   - it texts them a confirmation, and a reminder 1 hour before
 - If a calendar connection isn't ready yet, it's OK to start with a "pick a day and morning/afternoon" form that alerts Paul to confirm.
 
-## 3. Day-2 follow-up (only if nothing has happened)
+## 3. Last follow-up, 3 working days after the text (only if nothing has happened)
 
-Send on day 2 (or the next working day) only if they haven't replied, booked, or been marked contacted by Paul.
+Send only if they haven't replied, booked, or been marked contacted by Paul.
 
 - **If they gave an email:** send an email with a picture of the quote preview on their letterhead and the booking link. Include an unsubscribe link and the business address.
 - **If no email:** send one more text:
@@ -55,6 +59,7 @@ STOP or unsubscribe also marks them **do not contact** for every future campaign
 - **Stages on the job:** Unlocked → Texted → Replied → Call booked → Demo done → Proposal sent → Won / Lost.
 - **One-tap buttons:** Mark contacted, Booked, Not interested.
 - **Today list, each morning:** who unlocked yesterday, who's due a call, and who replied.
+- **Paul's call reminder:** move it from the next day to the working day after the automatic text, so Paul rings after they've had time to test. Keep the alert on unlock so Paul still sees every new lead straight away.
 - **Alert to Paul:** keep the existing text and bell alert on unlock. Add: "{name} replied" and "{name} booked {day time}".
 
 ## 6. Weekly numbers for the marketing team
@@ -80,7 +85,7 @@ A read-only page or CSV, e.g. `crm.measureflow.com.au/reports/try-funnel?week=YY
 
 ## Done when
 
-1. A test unlock with Paul's own mobile gets the text within 5 minutes.
+1. A test unlock with Paul's own mobile gets the text 2 days later (for testing, allow a setting to shorten the delay to a few minutes).
 2. Replying to that text alerts Paul.
 3. The booking link books a slot.
 4. The job moves through the stages.
