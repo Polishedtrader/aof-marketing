@@ -19,3 +19,7 @@ Draft caption (Paul's voice):
 > Anything still TBC stays flagged until it's sorted.
 > Builds start at $6,990. Support plans start at $199 a month.
 > Have a look: https://ecosystem.measureflow.com.au/?source=fb-group&utm_source=facebook&utm_medium=group&utm_campaign=cabinet-makers-australia&utm_content=quote-form
+
+## 19 Dec - "All built into one system" (Paul's line)
+one-system-1080x1350.png (make_one_system.py): "AI Office Flow. All built into one system." over 4 real screens -
+1 Quote (form), 2 Signed contract (printed), 3 Factory board (e18), 4 Payments (e07, Xero stages). Sample data. DRAFT.
