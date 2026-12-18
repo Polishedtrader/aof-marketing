@@ -1,0 +1,87 @@
+# Brief: complete the practice-quote funnel (automatic follow-up)
+
+**From:** Paul, MeasureFlow · 19 Dec 2026
+**For:** the MeasureFlow CRM chat (`Polishedtrader/measureflow-crm`). Paste this in. Nothing here changes the AI Office Flow main code.
+
+## Why
+
+The `/try` practice quote went live on 19 Dec. The first lead came in an hour after the Facebook post: Warren Magdziarz, Qld Kitchen Centre, job 1011-MAGDZIARZ.
+
+The CRM already captures the lead, alerts Paul and sets a call reminder. What's missing is everything after that: the prospect hears nothing until Paul gets to them. This brief closes the gap so every unlock moves towards a booked call:
+
+**Ad or post → /try unlock → automatic text → Paul's call → booked demo → proposal → sale**
+
+## 1. Automatic text to the prospect, 5 minutes after unlock
+
+- **Who gets it:** only people who ticked "MeasureFlow can contact me" (everyone who unlocks has), and only on their first unlock.
+- **From:** the same sender as the code text. It must accept replies, and replies go to Paul (forward as a text and a bell alert).
+- **Wording** (draft; Paul signs off before it goes live):
+
+> Hi {first name}, Paul from MeasureFlow. Thanks for trying the quote form. I ran a kitchen business for 25+ years and built this to get quoting off my evenings. Want to see it set up with {business}'s own door styles and prices? Reply with a good time, or book 15 min here: {booking link}. Reply STOP to opt out.
+
+- **Quiet hours:** only send 7am–7pm in the prospect's local time. Work it out from the mobile or the state if known; Queensland has no daylight saving. Outside those hours, send at 7:30am next day.
+
+## 2. Booking link
+
+- A simple page, e.g. `crm.measureflow.com.au/book/<code>`, showing Paul's free 15-minute slots for the next 5 working days.
+- When they pick a slot:
+  - it books it into Paul's calendar and the CRM job (stage **Call booked**)
+  - it texts them a confirmation, and a reminder 1 hour before
+- If a calendar connection isn't ready yet, it's OK to start with a "pick a day and morning/afternoon" form that alerts Paul to confirm.
+
+## 3. Day-2 follow-up (only if nothing has happened)
+
+Send on day 2 (or the next working day) only if they haven't replied, booked, or been marked contacted by Paul.
+
+- **If they gave an email:** send an email with a picture of the quote preview on their letterhead and the booking link. Include an unsubscribe link and the business address.
+- **If no email:** send one more text:
+
+> Hi {first name}, Paul again. The quote form's still there with {business} on it: {try link}. If it's worth 15 min, book a time: {booking link}. Reply STOP to opt out.
+
+- **That's the last automatic message.** After that it's Paul only.
+
+## 4. What stops the automatic messages
+
+Stop all automatic messages to a prospect straight away if any of these happen:
+- they reply (any reply)
+- they book
+- Paul marks them **contacted**, **not interested** or **cancel**
+- they text STOP, or unsubscribe from an email
+
+STOP or unsubscribe also marks them **do not contact** for every future campaign.
+
+## 5. For Paul in the CRM
+
+- **Stages on the job:** Unlocked → Texted → Replied → Call booked → Demo done → Proposal sent → Won / Lost.
+- **One-tap buttons:** Mark contacted, Booked, Not interested.
+- **Today list, each morning:** who unlocked yesterday, who's due a call, and who replied.
+- **Alert to Paul:** keep the existing text and bell alert on unlock. Add: "{name} replied" and "{name} booked {day time}".
+
+## 6. Weekly numbers for the marketing team
+
+A read-only page or CSV, e.g. `crm.measureflow.com.au/reports/try-funnel?week=YYYY-MM-DD`, so the Friday sales meeting can report on the funnel. Show by `utm_source` / `utm_campaign`:
+- unlocks
+- texts sent
+- replies
+- calls booked
+- demos done
+- proposals sent
+- won
+- STOP / unsubscribes
+
+## Rules
+
+- **Australian mobiles only**, as now.
+- **Nothing goes to anyone who didn't tick the contact box.**
+- Every text names MeasureFlow and has "Reply STOP to opt out". Every email has an unsubscribe link and the business address.
+- **No more than 2 automatic messages per prospect**, ever.
+- **Message wording is a draft until Paul approves it.** Build it with the wording editable in settings.
+- **Don't** change the AI Office Flow main code (`ai-office-flow`) or its Supabase.
+
+## Done when
+
+1. A test unlock with Paul's own mobile gets the text within 5 minutes.
+2. Replying to that text alerts Paul.
+3. The booking link books a slot.
+4. The job moves through the stages.
+5. The weekly numbers page shows the test.
