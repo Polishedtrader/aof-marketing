@@ -2,6 +2,16 @@
 
 Newest first.
 
+## Week ending Fri 18 Dec 2026 (Christmas pause)
+Doc: https://claude.ai/artifact/Xze9q7VJy6dCssTHJPC1iY (PDF in meetings/AOF-sales-meeting-2026-12-18.pdf)
+- Headline: paused week - 0 sends, 0 replies, 0 owner calls logged; 11 Dec decisions still unanswered. Before 18 Jan: ring Nicole (Unique Coastal), set the "Founding three" offer, say Feb-Apr build capacity.
+- This week: 0 first emails, 0 follow-ups (pause, confirmed by Paul 17 Dec), 0 replies/bounces/no-thanks; 3 follow-ups held for Mon 18 Jan 8:30am (Coffs Harbour Kitchens, G & A, Coffs Joinery). Practice-quote third email approved in principle 17 Dec - waits on letterhead picture.
+- All-time: 18 emailed, 18 delivered, 14 follow-ups delivered, 0 clicked, 0 interested replies, 0 bounced, 1 no-thanks (CDCM), 1 skipped (Bago). Subject test done: A 5 / B 4, both 0 clicks. Visits 0, owners met 0, demos 0, sales from marketing 0 (2 total, Paul's network).
+- Queue: 308 queued, 259 not Low, 246 sendable with a logo (~16 weeks at 3 a day from 18 Jan); 123 complete with owner.
+- Reports: 5 of 6 in - Email missing (Email writer stops before its Friday report in a pause; stand-in written). All 7 tasks ran. Corrections: Inbox 19 emailed/28 sends (18/32); Lead research 277 with logo/242 not Low (283/246) and re-asked Designer Living (settled 4 Dec); List builder's visit table includes CDCM, who unsubscribed - off the ring list.
+- Up for sign-off: 1 Founding three offer (+ perk a/b); 2 Feb-Apr build capacity; 3 ring Nicole Mon 21 Dec; 4 Planit Australia note; 5 plain-text follow-up A/B; 6 social packs 3+4; 7 skip meetings 25 Dec / 1 Jan. Carried: warm list, website access, phone-hour/drop-in results, Joinery Business Hub, Google Ads, Email writer pause-report fix.
+- PDF: Resend upload host blocked from the cloud and the PDF (94 KB) too big to pass inline from here; emailed without attachment (PDF in repo, doc link has everything). Email Resend 01a2874a-4811-7d40-8b13-25a409a0cd73.
+
 ## Week ending Fri 11 Dec 2026
 Doc: https://claude.ai/artifact/HhMho2wkonVLdNtFgo9epL (PDF in meetings/AOF-sales-meeting-2026-12-11.pdf)
 - Headline: 18 emailed, 0 clicks, 0 replies; Unique Coastal (the one live owner) has had no reply since her 7 Dec roadmap - close her before Christmas, and ring the 14 owners 14-16 Dec.
