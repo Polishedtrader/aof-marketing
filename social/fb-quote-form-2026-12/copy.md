@@ -29,3 +29,4 @@ src/form.png is now a fresh screenshot of today's main code (/quote/?try=standar
 Cabinetry & doors filled from the built-in pick lists, Doors style 3 Style list open. Old Oct screenshot kept as src/form-old-oct.png.
 Headline on the quote-form images: "Pick it from your own lists. It prints as your quote." + sub-line about the drop-down lists.
 The printed quote (src/printed.png, e06) is still the earlier sample - its values don't match the form exactly.
+- 19 Dec (Paul: "show the finished one that matches"): src/printed-latest.png is the printed QUOTATION from the same filled form (latest code, Preview tab; ABN/licence placeholders and watermark hidden). Used in quote-form-and-printed-1080x1350.png and tile 2 of one-system ("Printed quote").
