@@ -9,21 +9,25 @@ The `/try` practice quote went live on 19 Dec. The first lead came in an hour af
 
 The CRM already captures the lead, alerts Paul and sets a call reminder. What's missing is everything after that: the prospect hears nothing until Paul gets to them. This brief closes the gap so every unlock moves towards a booked call:
 
-**Ad or post → /try unlock → 2 days to test it → automatic text → Paul's call → booked demo → proposal → sale**
+**Ad or post → /try unlock → thank-you text → 3 days to test it → "15 min?" text → Paul's call → booked demo → proposal → sale**
 
-## 1. Automatic text to the prospect, 2 days after unlock
+## 1. Automatic texts to the prospect (Paul, 19 Dec 2026)
 
-**Paul, 19 Dec 2026:** give them about 2 days to try the quote form before the first message.
+Who gets them: only people who ticked "MeasureFlow can contact me" (everyone who unlocks has), and only on their first unlock. Send from the same sender as the code text. It must accept replies, and replies go to Paul as a text and a bell alert.
 
-- **When:** 2 days after the first unlock, at about 9:30am their local time. If that lands on a weekend or a public holiday, send on the next working day.
+### Text 1: straight after they fill in the form (with the quote form opening)
 
-- **Who gets it:** only people who ticked "MeasureFlow can contact me" (everyone who unlocks has), and only on their first unlock.
-- **From:** the same sender as the code text. It must accept replies, and replies go to Paul (forward as a text and a bell alert).
-- **Wording** (Paul's angle, 19 Dec: the time saved, not his background; final sign-off before it goes live):
+> Hi {first name}, thanks for taking a look at the MeasureFlow quotation system, one of the many tools that are part of the MeasureFlow CRM. Have a play: nothing is saved. Paul, MeasureFlow. Reply STOP to opt out.
 
-> Hi {first name}, Paul from MeasureFlow. Hope you've had a chance to try the quote form. Have you got 15 min to chat about how our quote system could save {business} hours of work this coming financial year? Reply with a good time, or book here: {booking link}. Reply STOP to opt out.
+### Text 2: 3 days later, at about 9:30am their local time
 
-- **Quiet hours:** only send 7am–7pm in the prospect's local time. Work it out from the state if known; Queensland has no daylight saving.
+If day 3 lands on a weekend or a public holiday, send on the next working day.
+
+> Hi {first name}, Paul from MeasureFlow. Now you've had a look at our quotation and contract formats, have you got 15 min to chat about how we can save {business} hours of time this financial year? Reply with a good time, or book here: {booking link}. Reply STOP to opt out.
+
+### Quiet hours
+
+Only send 7am–7pm in the prospect's local time. Work it out from the state if known; Queensland has no daylight saving.
 
 ## 2. Booking link
 
@@ -33,16 +37,9 @@ The CRM already captures the lead, alerts Paul and sets a call reminder. What's 
   - it texts them a confirmation, and a reminder 1 hour before
 - If a calendar connection isn't ready yet, it's OK to start with a "pick a day and morning/afternoon" form that alerts Paul to confirm.
 
-## 3. Last follow-up, 3 working days after the text (only if nothing has happened)
+## 3. No more automatic messages after text 2
 
-Send only if they haven't replied, booked, or been marked contacted by Paul.
-
-- **If they gave an email:** send an email with a picture of the quote preview on their letterhead and the booking link. Include an unsubscribe link and the business address.
-- **If no email:** send one more text:
-
-> Hi {first name}, Paul again. Quoting is where the hours go. 15 min is all it takes to see how much time our quote system could give {business} back: {booking link}. The quote form's still there to try: {try link}. Reply STOP to opt out.
-
-- **That's the last automatic message.** After that it's Paul only.
+After text 2, it's Paul only. His call reminder is set for the working day after text 2.
 
 ## 4. What stops the automatic messages
 
@@ -59,7 +56,7 @@ STOP or unsubscribe also marks them **do not contact** for every future campaign
 - **Stages on the job:** Unlocked → Texted → Replied → Call booked → Demo done → Proposal sent → Won / Lost.
 - **One-tap buttons:** Mark contacted, Booked, Not interested.
 - **Today list, each morning:** who unlocked yesterday, who's due a call, and who replied.
-- **Paul's call reminder:** move it from the next day to the working day after the automatic text, so Paul rings after they've had time to test. Keep the alert on unlock so Paul still sees every new lead straight away.
+- **Paul's call reminder:** move it from the next day to the working day after text 2, so Paul rings after they've had time to test. Keep the alert on unlock so Paul still sees every new lead straight away.
 - **Alert to Paul:** keep the existing text and bell alert on unlock. Add: "{name} replied" and "{name} booked {day time}".
 
 ## 6. Weekly numbers for the marketing team
@@ -79,13 +76,13 @@ A read-only page or CSV, e.g. `crm.measureflow.com.au/reports/try-funnel?week=YY
 - **Australian mobiles only**, as now.
 - **Nothing goes to anyone who didn't tick the contact box.**
 - Every text names MeasureFlow and has "Reply STOP to opt out". Every email has an unsubscribe link and the business address.
-- **No more than 2 automatic messages per prospect**, ever.
+- **No more than 2 automatic messages per prospect**, ever: text 1 and text 2.
 - **Message wording is a draft until Paul approves it.** Build it with the wording editable in settings.
 - **Don't** change the AI Office Flow main code (`ai-office-flow`) or its Supabase.
 
 ## Done when
 
-1. A test unlock with Paul's own mobile gets the text 2 days later (for testing, allow a setting to shorten the delay to a few minutes).
+1. A test unlock with Paul's own mobile gets text 1 straight away and text 2 three days later. For testing, allow a setting to shorten the delay to a few minutes.
 2. Replying to that text alerts Paul.
 3. The booking link books a slot.
 4. The job moves through the stages.
