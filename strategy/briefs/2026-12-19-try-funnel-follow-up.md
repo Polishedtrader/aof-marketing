@@ -71,6 +71,14 @@ A read-only page or CSV, e.g. `crm.measureflow.com.au/reports/try-funnel?week=YY
 - won
 - STOP / unsubscribes
 
+## 7. Existing enquiry: run it through as soon as it's live (Paul, 19 Dec)
+
+Job **1011-MAGDZIARZ**: Warren Magdziarz, Qld Kitchen Centre, 0488 114 121, warren@qldkitchencentre.com.au. He unlocked the quote on 19 Dec at 10:06am, from Facebook / cabinet-makers, and ticked the contact box.
+
+1. When the funnel is live, **send him text 1 straight away**, unless Paul has already marked him contacted.
+2. **Schedule text 2** 3 days after that, at 9:30am Queensland time, on a working day.
+3. Do the same for anyone else who unlocked before the funnel went live and ticked the contact box. List them for Paul first.
+
 ## Rules
 
 - **Australian mobiles only**, as now.
