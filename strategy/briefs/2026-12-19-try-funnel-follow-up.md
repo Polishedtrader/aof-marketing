@@ -19,9 +19,9 @@ The CRM already captures the lead, alerts Paul and sets a call reminder. What's 
 
 - **Who gets it:** only people who ticked "MeasureFlow can contact me" (everyone who unlocks has), and only on their first unlock.
 - **From:** the same sender as the code text. It must accept replies, and replies go to Paul (forward as a text and a bell alert).
-- **Wording** (draft; Paul signs off before it goes live):
+- **Wording** (Paul's angle, 19 Dec: the time saved, not his background; final sign-off before it goes live):
 
-> Hi {first name}, Paul from MeasureFlow. Hope you've had a chance to try the quote form. I ran a kitchen business for 25+ years and built this to get quoting off my evenings. Want to see it set up with {business}'s own door styles and prices? Reply with a good time, or book 15 min here: {booking link}. Reply STOP to opt out.
+> Hi {first name}, Paul from MeasureFlow. Hope you've had a chance to try the quote form. Have you got 15 min to chat about how our quote system could save {business} hours of work this coming financial year? Reply with a good time, or book here: {booking link}. Reply STOP to opt out.
 
 - **Quiet hours:** only send 7am–7pm in the prospect's local time. Work it out from the state if known; Queensland has no daylight saving.
 
@@ -40,7 +40,7 @@ Send only if they haven't replied, booked, or been marked contacted by Paul.
 - **If they gave an email:** send an email with a picture of the quote preview on their letterhead and the booking link. Include an unsubscribe link and the business address.
 - **If no email:** send one more text:
 
-> Hi {first name}, Paul again. The quote form's still there with {business} on it: {try link}. If it's worth 15 min, book a time: {booking link}. Reply STOP to opt out.
+> Hi {first name}, Paul again. Quoting is where the hours go. 15 min is all it takes to see how much time our quote system could give {business} back: {booking link}. The quote form's still there to try: {try link}. Reply STOP to opt out.
 
 - **That's the last automatic message.** After that it's Paul only.
 
