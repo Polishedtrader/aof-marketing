@@ -30,3 +30,13 @@ Cabinetry & doors filled from the built-in pick lists, Doors style 3 Style list 
 Headline on the quote-form images: "Pick it from your own lists. It prints as your quote." + sub-line about the drop-down lists.
 The printed quote (src/printed.png, e06) is still the earlier sample - its values don't match the form exactly.
 - 19 Dec (Paul: "show the finished one that matches"): src/printed-latest.png is the printed QUOTATION from the same filled form (latest code, Preview tab; ABN/licence placeholders and watermark hidden). Used in quote-form-and-printed-1080x1350.png and tile 2 of one-system ("Printed quote").
+
+## 19 Dec - End-of-year version (Paul's line) - DRAFT
+end-of-year-break-1080x1350.png: "Time for a well-earned break. Next year, quote quicker." over the latest form + its matching printed quote.
+Caption draft:
+> End of year - time for a well-earned break.
+> Give yourself a break next year too, with a quicker quoting system.
+> Pick doors, carcase, handles and benchtops from your own drop-down lists, and it prints as your quote on your letterhead.
+> Anything still TBC stays flagged until it's sorted - nothing goes to the factory half-finished.
+> Built by a kitchen maker of 25 years. Builds start at $6,990. Support plans start at $199 a month.
+> Have a look: https://ecosystem.measureflow.com.au/?source=fb-group&utm_source=facebook&utm_medium=group&utm_campaign=cabinet-makers-australia&utm_content=end-of-year-quote

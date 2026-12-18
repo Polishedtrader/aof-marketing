@@ -30,7 +30,8 @@ async def main():
         br = await p.chromium.launch()
         for name, h, html in [("quote-form-1080x1350.png",1350,ONE.format(f=FONTS,h=1350,a=A,b=B,img=FORM_T)),
                               ("quote-form-1080x1080.png",1080,ONE.format(f=FONTS,h=1080,a=A,b=B,img=FORM_S)),
-                              ("quote-form-and-printed-1080x1350.png",1350,TWO.format(f=FONTS,a=A,b=B,form=FORM_SIDE,pr=PRINT))]:
+                              ("quote-form-and-printed-1080x1350.png",1350,TWO.format(f=FONTS,a=A,b=B,form=FORM_SIDE,pr=PRINT)),
+                              ("end-of-year-break-1080x1350.png",1350,TWO.format(f=FONTS,a="Time for a well-earned break.",b="Next year, quote quicker.",form=FORM_SIDE,pr=PRINT))]:
             pg = await br.new_page(viewport={"width":1080,"height":h}); await pg.set_content(html); await pg.wait_for_timeout(400)
             await pg.screenshot(path=str(H/name)); await pg.close()
         await br.close()
