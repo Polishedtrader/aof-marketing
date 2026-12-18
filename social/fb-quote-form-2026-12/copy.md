@@ -22,4 +22,4 @@ Draft caption (Paul's voice):
 
 ## 19 Dec - "All built into one system" (Paul's line)
 one-system-1080x1350.png (make_one_system.py): "AI Office Flow. All built into one system." over 4 real screens -
-1 Quote (form), 2 Signed contract (printed), 3 Factory board (e18), 4 Payments (e07, Xero stages). Sample data. DRAFT.
+1 Quote (form), 2 Signed contract (printed), 3 TBC items flagged (e21 To do card + e18b hold-at-schedule box), 4 Payments (e07, Xero stages). Sample data. DRAFT.

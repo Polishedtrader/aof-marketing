@@ -10,17 +10,17 @@ def crop(src, box=None):
 FONTS = f"@font-face{{font-family:P;font-weight:700;src:url(data:font/woff;base64,{b64(F/'poppins-latin-700-normal.woff')})}}"
 TILES = [("1  Quote", crop("form.png", (0, 260, 1085, 1000))),
          ("2  Signed contract", crop("printed.png", (0, 0, 993, 740))),
-         ("3  Factory board", crop("e18-board.png", (0, 280, 1000, 1025))),
+         ("3  TBC items flagged", [crop("e21-todo.png", (368, 840, 1232, 1050)), crop("e18b-board-card.png", (25, 225, 1000, 400))]),
          ("4  Payments", crop("e07-payments.png"))]
-tile = lambda t, img: f'''<div style="background:#1a1a1a;border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:10px;overflow:hidden">
+tile = lambda t, img, pad='': f'''<div style="background:#1a1a1a;border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:10px;overflow:hidden">
 <div style="font:700 26px P;color:#C1683A">{t}</div>
-<div style="flex:1;border-radius:10px;overflow:hidden;background:#fff"><img src="data:image/png;base64,{img}" style="width:100%;display:block"></div></div>'''
+<div style="flex:1;border-radius:10px;overflow:hidden;background:#F7F5F0;display:flex;flex-direction:column;gap:10px;{pad}">{"".join(f'<img src="data:image/png;base64,{i}" style="width:100%;display:block;border-radius:6px">' for i in (img if isinstance(img,list) else [img]))}</div></div>'''
 HTML = f"""<html><head><style>{FONTS}</style></head><body style="margin:0"><div style="width:1080px;height:1350px;background:#0A0A0A;box-sizing:border-box;
 padding:64px 40px 40px;display:flex;flex-direction:column;font-family:P;color:#fff">
 <div style="padding:0 20px;font:700 66px/1.08 P;letter-spacing:-1px">AI Office Flow.<br><span style="color:#C1683A">All built into one system.</span></div>
 <div style="padding:18px 20px 0;font:700 30px/1.3 P;color:#bbb">Type the kitchen in once - quote, contract, factory and payments all carry it.</div>
 <div style="margin-top:34px;flex:1;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:20px">
-{''.join(tile(t,i) for t,i in TILES)}</div></div></body></html>"""
+{''.join(tile(t,i,'padding:10px' if isinstance(i,list) else '') for t,i in TILES)}</div></div></body></html>"""
 async def main():
     async with async_playwright() as p:
         br = await p.chromium.launch(); pg = await br.new_page(viewport={"width":1080,"height":1350})
