@@ -40,3 +40,4 @@ Caption draft:
 > Anything still TBC stays flagged until it's sorted - nothing goes to the factory half-finished.
 > Built by a kitchen maker of 25 years. Builds start at $6,990. Support plans start at $199 a month.
 > Have a look: https://ecosystem.measureflow.com.au/?source=fb-group&utm_source=facebook&utm_medium=group&utm_campaign=cabinet-makers-australia&utm_content=end-of-year-quote
+- 19 Dec (Paul: 'where is AI Office Flow branding, this is an ad'): brand bar added to every quote-form image - AOF app icon, 'AI Office Flow' wordmark, 'by MeasureFlow', ecosystem.measureflow.com.au.
