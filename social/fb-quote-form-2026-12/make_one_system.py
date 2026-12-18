@@ -8,7 +8,7 @@ def crop(src, box=None):
     im = Image.open(H/"src"/src); im = im.crop(box) if box else im
     buf = io.BytesIO(); im.save(buf, "PNG"); return base64.b64encode(buf.getvalue()).decode()
 FONTS = f"@font-face{{font-family:P;font-weight:700;src:url(data:font/woff;base64,{b64(F/'poppins-latin-700-normal.woff')})}}"
-TILES = [("1  Quote", crop("form.png", (0, 260, 1085, 1000))),
+TILES = [("1  Quote", crop("form.png", (0, 0, 2316, 1294))),
          ("2  Signed contract", crop("printed.png", (0, 0, 993, 740))),
          ("3  TBC items flagged", [crop("e21-todo.png", (368, 840, 1232, 1050)), crop("e18b-board-card.png", (25, 225, 1000, 400))]),
          ("4  Payments", crop("e07-payments.png"))]

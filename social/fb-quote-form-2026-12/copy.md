@@ -23,3 +23,9 @@ Draft caption (Paul's voice):
 ## 19 Dec - "All built into one system" (Paul's line)
 one-system-1080x1350.png (make_one_system.py): "AI Office Flow. All built into one system." over 4 real screens -
 1 Quote (form), 2 Signed contract (printed), 3 TBC items flagged (e21 To do card + e18b hold-at-schedule box), 4 Payments (e07, Xero stages). Sample data. DRAFT.
+
+## 19 Dec - redone on the LATEST form (Paul: "the latest form with drop-down pick options")
+src/form.png is now a fresh screenshot of today's main code (/quote/?try=standard run locally, practice watermark hidden for the shot):
+Cabinetry & doors filled from the built-in pick lists, Doors style 3 Style list open. Old Oct screenshot kept as src/form-old-oct.png.
+Headline on the quote-form images: "Pick it from your own lists. It prints as your quote." + sub-line about the drop-down lists.
+The printed quote (src/printed.png, e06) is still the earlier sample - its values don't match the form exactly.
