@@ -1,0 +1,21 @@
+# Quote form - Facebook images (19 Dec 2026, DRAFT until Paul approves)
+
+Real screenshots of the live AI Office Flow quote form and its printed quote (sample data: "Your Kitchen Co", Sarah Mitchell).
+No AI images. Built by make.py from src/ (copied read-only from ai-office-flow web/public/ecosystem/interface/ e05, e06).
+
+| File | Use |
+|---|---|
+| quote-form-and-printed-1080x1350.png | Best pick: form + the printed quote it makes. Feed / group post / ad (4:5) |
+| quote-form-1080x1350.png | Form only, 4:5 |
+| quote-form-1080x1080.png | Form only, square |
+
+Headline on the image: "Type the kitchen in once. It prints as your quote."
+
+Draft caption (Paul's voice):
+> Still typing the same kitchen into a spreadsheet, then again into a Word quote, then again for the factory?
+> This is the quote form I built from 25 years of running a kitchen business.
+> Doors, carcase, handles, benchtops, appliances - typed in once.
+> It prints as your quote on your letterhead, the customer signs it online, and the same lines go to the factory sheet.
+> Anything still TBC stays flagged until it's sorted.
+> Builds start at $6,990. Support plans start at $199 a month.
+> Have a look: https://ecosystem.measureflow.com.au/?source=fb-group&utm_source=facebook&utm_medium=group&utm_campaign=cabinet-makers-australia&utm_content=quote-form

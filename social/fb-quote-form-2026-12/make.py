@@ -1,0 +1,35 @@
+# Facebook images of the AI Office Flow quote form: headline over REAL screenshots (sample data, no AI images).
+# Sources copied read-only from ai-office-flow web/public/ecosystem/interface/ (e05 form, e06 printed quote).
+import asyncio, base64, io, pathlib
+from PIL import Image
+from playwright.async_api import async_playwright
+H = pathlib.Path(__file__).parent; R = H.parents[1]; F = R/"web/public/email/fonts"
+def b64(p): return base64.b64encode(pathlib.Path(p).read_bytes()).decode()
+def crop(src, box):
+    im = Image.open(H/"src"/src).crop(box); buf = io.BytesIO(); im.save(buf, "PNG"); return base64.b64encode(buf.getvalue()).decode()
+FONTS = f"@font-face{{font-family:P;font-weight:700;src:url(data:font/woff;base64,{b64(F/'poppins-latin-700-normal.woff')})}}"
+FORM = crop("form.png", (0, 260, 1085, 1700))      # Kitchen: cabinetry, benchtops, accessories (two-picture layout)
+FORM_T = crop("form.png", (0, 260, 1085, 1370))    # sized so the picture sits under the headline (1080x1350)
+FORM_S = crop("form.png", (0, 260, 1085, 1075))    # same for 1080x1080
+PRINT = crop("printed.png", (0, 0, 993, 1480))      # letterhead to delivery & installation
+A = "Type the kitchen in once."; B = "It prints as your quote."
+ONE = """<html><head><style>{f}</style></head><body style="margin:0"><div style="width:1080px;height:{h}px;background:#0A0A0A;box-sizing:border-box;
+padding:70px 40px 0;display:flex;flex-direction:column;font-family:P;color:#fff;overflow:hidden">
+<div style="padding:0 30px;font:700 68px/1.08 P;letter-spacing:-1px">{a}<br><span style="color:#C1683A">{b}</span></div>
+<img src="data:image/png;base64,{img}" style="display:block;margin-top:auto;width:1000px;border-radius:14px 14px 0 0"></div></body></html>"""
+TWO = """<html><head><style>{f}</style></head><body style="margin:0"><div style="width:1080px;height:1350px;background:#0A0A0A;box-sizing:border-box;
+padding:70px 40px 0;position:relative;font-family:P;color:#fff;overflow:hidden">
+<div style="padding:0 30px;font:700 68px/1.08 P;letter-spacing:-1px">{a}<br><span style="color:#C1683A">{b}</span></div>
+<img src="data:image/png;base64,{form}" style="position:absolute;left:40px;top:330px;width:640px;border-radius:14px">
+<img src="data:image/png;base64,{pr}" style="position:absolute;right:40px;top:470px;width:560px;border-radius:14px;box-shadow:0 20px 60px rgba(0,0,0,.6)">
+</div></body></html>"""
+async def main():
+    async with async_playwright() as p:
+        br = await p.chromium.launch()
+        for name, h, html in [("quote-form-1080x1350.png",1350,ONE.format(f=FONTS,h=1350,a=A,b=B,img=FORM_T)),
+                              ("quote-form-1080x1080.png",1080,ONE.format(f=FONTS,h=1080,a=A,b=B,img=FORM_S)),
+                              ("quote-form-and-printed-1080x1350.png",1350,TWO.format(f=FONTS,a=A,b=B,form=FORM,pr=PRINT))]:
+            pg = await br.new_page(viewport={"width":1080,"height":h}); await pg.set_content(html); await pg.wait_for_timeout(400)
+            await pg.screenshot(path=str(H/name)); await pg.close()
+        await br.close()
+asyncio.run(main())
