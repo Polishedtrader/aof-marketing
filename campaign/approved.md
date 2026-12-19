@@ -31,3 +31,10 @@ Newest first: date approved, what, where the copy is, start date.
 ## 17 Dec 2026 - Practice-quote follow-up (layout approved by Paul, test v3)
 - Paul: "That's our follow up to send out after" / "Follows the first two emails" = a THIRD email, after the first email and the existing follow-up (default: 3 working days after the follow-up, 8:30am). Applies to the businesses already emailed once it is live. Layout: their quote on their own letterhead (real screenshot, their logo) at the very top, then the short intro, the form screenshot, and one button to their practice quote link.
 - Not live yet: it needs the per-business letterhead picture from officeflow (brief: strategy/briefs/2026-12-17-email-art-quote-letterhead.md, for the Service Graph Ai chat).
+
+## 19 Dec 2026 - NEW FOLLOW-UP TEMPLATE: copies the Facebook ad (Paul approved)
+- Paul: the follow-up should copy the FB ad ("it's hitting the mark with the hook"); "use this, change to this year if after Jan 1".
+- `python3 campaign/followup.py <address>` now builds the ad follow-up (build_apps.py build_follow_ad): the ad image at the top, ad wording personalised with first name and business, button to crm.measureflow.com.au/try?utm_source=email&utm_medium=followup&utm_campaign=jan-2027&utm_content=<business>, reply / Not for us / unsubscribe as before.
+- Image: before 1 Jan "Time for a well-earned break. Next year, quote quicker."; from 1 Jan "Back from a well-earned break? This year, quote quicker." (social/fb-xmas-2026-12/new-year-quote-quicker-1080x1350.png). Subject: "<Business>: quote quicker this year".
+- LOGO RULE for this follow-up: it has NO logo pictures (it's the ad image, same for everyone). The logo check (a)-(d) applies to the FIRST email only; don't hold this follow-up for logo checks. The business still needs a logo to get the first email.
+- Applies from 18 Jan 2027, including the 3 held follow-ups (Coffs Harbour Kitchens, G & A Cabinets, Coffs Joinery): rebuild them with followup.py before booking.

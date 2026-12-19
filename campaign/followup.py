@@ -1,4 +1,4 @@
-"""Follow-up email, 3 working days after Email 1 (template approved by Paul 18 Nov 2026, no daily sign-off needed).
+"""Follow-up email, 3 working days after Email 1. From 19 Dec 2026 this is the Facebook-ad follow-up (build_follow_ad, approved by Paul 19 Dec).
   python3 campaign/followup.py <address>              builds campaign/followups/<html_file>, prints subject + send time
   python3 campaign/followup.py <address> --id <id>    records the Resend email id (to cancel it later)
   python3 campaign/followup.py <address> --cancelled  records that it was cancelled

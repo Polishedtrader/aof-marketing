@@ -323,6 +323,67 @@ def build(biz, first, email, site, logo, link):
 </table></td></tr></table></body></html>""")
 
 
+# Follow-up copying the Facebook ad (approved by Paul 19 Dec 2026). Image switches on 1 Jan:
+# before 1 Jan "Time for a well-earned break. Next year, quote quicker."; from 1 Jan "Back from a well-earned break? This year, quote quicker."
+AD_IMG = "https://raw.githubusercontent.com/Polishedtrader/aof-marketing/main/social/fb-xmas-2026-12/"
+def _ad_year():
+    import datetime
+    from zoneinfo import ZoneInfo
+    d = datetime.datetime.now(ZoneInfo("Australia/Sydney")).date()
+    return "next" if (d.month == 12) else "this"
+
+
+def follow_ad_subject(biz):
+    return f"{biz}: quote quicker {_ad_year()} year"
+
+
+def build_follow_ad(biz, first, email, site):
+    img = AD_IMG + ("end-of-year-break-try-link-1080x1350.png" if _ad_year() == "next" else "new-year-quote-quicker-1080x1350.png")
+    slug = re.sub(r"[^a-z0-9]+", "-", biz.lower()).strip("-")
+    link = esc("https://crm.measureflow.com.au/try?utm_source=email&utm_medium=followup&utm_campaign=jan-2027&utm_content=" + slug)
+    nope = esc("mailto:" + REPLY + "?subject=" + quote(f"No thanks \u2013 {biz}") + "&body=" + quote(f"Thanks Paul, not for us right now. Please take {email} off your list.\n"))
+    book = esc("mailto:" + REPLY + "?subject=" + quote(f"Show me \u2013 {biz}"))
+    hi = f"Hi {esc(first)}," if first else f"Hi {esc(biz)} team,"
+    F = "'Inter','Helvetica Neue',Arial,sans-serif"; P = "'Poppins','Helvetica Neue',Arial,sans-serif"
+    def li(b, t, last=False):
+        pb = "0" if last else "8px"
+        return (f'<tr><td valign="top" style="color:#C1683A;font-weight:700;padding:0 10px {pb} 0">&bull;</td>'
+                f'<td style="padding:0 0 {pb};font:400 16px/1.55 {F};color:#2A2A2A"><b>{b}</b> {t}</td></tr>')
+    return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(follow_ad_subject(biz))}</title>
+<style>body{{margin:0;padding:0;background:#EFEBE4}} @media (max-width:620px){{.w{{width:100%!important}} .px{{padding-left:20px!important;padding-right:20px!important}}}}</style></head>
+<body style="margin:0;padding:0;background:#EFEBE4">
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;color:#EFEBE4">Try the quote form yourself. 5 minutes, nothing saved.</div>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#EFEBE4"><tr><td align="center" style="padding:24px 12px">
+<table role="presentation" class="w" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px;background:#FAF8F4;border-radius:16px;overflow:hidden">
+<tr><td style="background:#0A0A0A;padding:0"><a href="{link}"><img src="{img}" width="600" alt="Quote quicker. The AI Office Flow quote form and a finished quote." style="display:block;width:100%;max-width:600px;height:auto;border:0"></a></td></tr>
+<tr><td class="px" style="padding:30px 32px 6px;font:400 16px/1.65 {F};color:#2A2A2A">
+<p style="margin:0 0 16px">{hi}</p>
+<p style="margin:0 0 16px">Quoting a kitchen shouldn&#8217;t take your whole evening.</p>
+<p style="margin:0 0 16px">The machines in the workshop get smarter every year, but the office is still on paper. AI Office Flow is one system from enquiry to install:</p>
+<table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:0 0 16px">
+{li("Quote quicker:", "door styles, materials and finishes from dropdowns, trades priced as one amount")}
+{li("One quote, no retyping:", "it flows into the contract and the factory sheet")}
+{li("Your own customer app", f"with the {esc(biz)} logo: drawings, payments and install dates")}
+{li("Reminders", "for your team and trades, so nothing gets missed", True)}
+</table>
+<p style="margin:0">Try the quote form yourself with {esc(biz)} on the quote. 5 minutes, made-up customer, nothing saved. Best on a laptop.</p>
+</td></tr>
+<tr><td class="px" align="center" style="padding:26px 32px 8px">
+<table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td align="center" bgcolor="#C1683A" style="border-radius:10px">
+<a href="{link}" style="display:inline-block;padding:16px 28px;font:700 16px/1 {P};color:#FFFFFF;text-decoration:none;border-radius:10px">Try the quote form &rarr;</a></td></tr></table>
+<div style="font:400 15px/1.6 {F};color:#2A2A2A;padding-top:16px">If it&#8217;s worth 15 minutes, <a href="{book}" style="color:#C1683A">reply</a> and I&#8217;ll show you how much time it could save you this year.</div>
+<table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin-top:18px"><tr><td align="center" style="border:1px solid #CFC8BD;border-radius:10px">
+<a href="{nope}" style="display:inline-block;padding:11px 22px;font:600 14px/1 {F};color:#6B6B6B;text-decoration:none;border-radius:10px">Not for us right now</a></td></tr></table>
+</td></tr>
+<tr><td class="px" style="padding:24px 32px 30px"><table role="presentation" cellpadding="0" cellspacing="0" border="0" style="border-top:1px solid #E6E0D6;width:100%"><tr><td style="padding-top:18px">
+<div style="font:700 16px/1.3 {P};color:#0A0A0A">Paul Snelling</div>
+<div style="font:400 14px/1.6 {F};color:#6B6B6B">AI Office Flow by MeasureFlow<br><span style="color:#0A0A0A">0412 706 791</span> &middot; <a href="mailto:{REPLY}" style="color:#C1683A;text-decoration:none">{REPLY}</a></div></td></tr></table></td></tr>
+<tr><td class="px" style="background:#0A0A0A;padding:22px 32px;font:400 12px/1.6 {F};color:#9A958D">
+<span style="color:#FFFFFF;font-weight:600">MeasureFlow &middot; AI Office Flow</span> &middot; PO Box 59, Beechwood NSW 2446<br>
+I&#8217;m writing because {esc(email)} is publicly listed for {esc(biz)} business enquiries. Not for you? <a href="mailto:{REPLY}?subject=Unsubscribe%20{esc(email)}" style="color:#C1683A">Unsubscribe</a> or reply &#8220;no thanks&#8221; and I won&#8217;t email again.</td></tr>
+</table></td></tr></table></body></html>"""
+
+
 def follow_subject(biz):
     return f"Following up: the {biz} apps"
 
@@ -437,8 +498,8 @@ if __name__ == "__main__":
     ICON.update({r["business"]: r.get("icon", "") for r in people.values() if r.get("icon")})
     if len(sys.argv) > 2 and sys.argv[1] == "--follow":
         r = people[sys.argv[2].lower()]
-        open(sys.argv[3], "w").write(build_follow(r["business"], r["first"], r["to"], r["site"], r["logo"], r["link"]))
-        print(follow_subject(r["business"])); sys.exit()
+        open(sys.argv[3], "w").write(build_follow_ad(r["business"], r["first"], r["to"], r["site"]))
+        print(follow_ad_subject(r["business"])); sys.exit()
     if len(sys.argv) > 2 and sys.argv[1] == "--one":
         r = people[sys.argv[2].lower()]
         open(sys.argv[3], "w").write(build(r["business"], r["first"], r["to"], r["site"], r["logo"], r["link"]))
