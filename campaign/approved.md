@@ -46,3 +46,7 @@ Newest first: date approved, what, where the copy is, start date.
 - First email: the 3 app-preview links and 2 demo links now go to crm.measureflow.com.au/try (utm_medium=first-email, utm_content=<business>, prefilled business/website/logo). Labels changed to "Try the <Business> quote form" / "Try it yourself". The app pictures still show their logo (logo rule unchanged; check (c) now applies to /email-art links only - there are no /preview/apps links any more).
 - Follow-up: same, utm_medium=followup. Third (practice-quote) email, when built: same rule.
 - No name or email in links. mailto reply / no thanks / unsubscribe unchanged.
+
+## 19 Dec 2026 - LOCKED IN by Paul: "lock in follow up with form link"
+- The follow-up (build_follow_ad) is APPROVED and final: personalised hook ("Back from a well-earned break, <first>? <Business>, quote quicker this year."), their logo badge under it, the real screenshots, ad wording, and every link to crm.measureflow.com.au/try with utm_source=email&utm_medium=followup&utm_content=<business> plus business/website/logo prefill.
+- Email writer uses it for every follow-up from Mon 18 Jan 2027, starting with the 3 held ones (Coffs Harbour Kitchens, G & A Cabinets, Coffs Joinery). No changes without Paul.
