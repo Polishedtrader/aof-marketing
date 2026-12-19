@@ -418,3 +418,8 @@ Dropped this week: owner Facebook groups (#10).
 ## 17 Dec 2026 - Practice quote follow-up (DRAFT, for Paul's sign-off)
 - Follow-up email with the business's own practice quote link (their logo on the letterhead, watermarked, nothing saved). Mock-up: campaign/drafts/followup-practice-quote-coffs-joinery.html; emailed to Paul 17 Dec (Resend 01a28239-49a0-7257-bd79-e76ad32f4335).
 - Links: reports/practice-quote-links.md (campaign/practice_links.py). Opens not tracked until the MeasureFlow CRM short link is built.
+
+## 19 Dec 2026 - Follow-up email to copy the FB ad (DRAFT for Paul's sign-off)
+- Paul: the email follow-up should copy the Facebook ad, "it's hitting the mark with the hook".
+- Mock-up: campaign/drafts/followup-quote-quicker-coffs-joinery.html (ad image at top, ad wording, button to crm.measureflow.com.au/try?utm_source=email&utm_medium=followup&utm_campaign=jan-2027&utm_content=<business>). Test emailed to Paul 19 Dec (Resend 01a28bb4-700e-7a44-b2ba-958b4e249f82).
+- Once approved: replaces the current follow-up template from 18 Jan (incl. the 3 held follow-ups); image to be hosted on officeflow/ecosystem rather than GitHub raw.
