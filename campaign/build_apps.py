@@ -351,9 +351,13 @@ def build_follow_ad(biz, first, email, site, logo=""):
     # Paul 19 Dec: personalised - the button opens THEIR practice quote with their name and logo on the letterhead.
     link = esc(practice_link(biz, logo, site)) if logo else esc("https://crm.measureflow.com.au/try?utm_source=email&utm_medium=followup&utm_campaign=jan-2027&utm_content=" + slug)
     _lg = logo_src(logo) if logo else ""
-    strip = (f'<tr><td class="px" style="background:#0A0A0A;padding:0 32px 26px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#FFFFFF;border-radius:12px"><tr>'
-             f'<td width="96" align="center" valign="middle" style="padding:14px 0 14px 14px"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td align="center" valign="middle" width="72" height="72" style="width:72px;height:72px;background:{lbg(biz, _lg)};border:1px solid #E6E0D6;border-radius:15px;padding:4px">{logo_or_name(_lg, biz, 24, 10)}</td></tr></table></td>'
-             f'<td valign="middle" style="padding:14px 16px;font:400 15px/1.5 \'Inter\',\'Helvetica Neue\',Arial,sans-serif;color:#2A2A2A"><b style="color:#0A0A0A">We&#8217;ve set it up for {esc(biz)}.</b> Your name and logo on the quote letterhead.<br><a href="{link}" style="color:#C1683A;font-weight:600;text-decoration:none">Open your quote form &rarr;</a></td></tr></table></td></tr>') if logo else ""
+    # Dark-mode safe (Paul's phone, 19 Dec): logo as an /email-art badge picture (white card baked in), stacked, on the dark band.
+    strip = (f'<tr><td class="px" align="center" style="background:#0A0A0A;padding:6px 32px 30px;text-align:center">'
+             f'<a href="{link}" style="text-decoration:none">{art("badge", biz, logo, site, 240, 62, biz)}</a>'
+             f'<div style="font:700 19px/1.35 \'Poppins\',\'Helvetica Neue\',Arial,sans-serif;color:#FFFFFF;padding-top:16px">We&#8217;ve set it up for {esc(biz)}.</div>'
+             f'<div style="font:400 15px/1.5 \'Inter\',\'Helvetica Neue\',Arial,sans-serif;color:#D8D2C8;padding-top:4px">Your name and logo on the quote letterhead.</div>'
+             f'<div style="padding-top:10px"><a href="{link}" style="font:600 16px/1.4 \'Inter\',\'Helvetica Neue\',Arial,sans-serif;color:#E08A55;text-decoration:none">Open your quote form &rarr;</a></div>'
+             f'</td></tr>') if logo else ""
     nope = esc("mailto:" + REPLY + "?subject=" + quote(f"No thanks \u2013 {biz}") + "&body=" + quote(f"Thanks Paul, not for us right now. Please take {email} off your list.\n"))
     book = esc("mailto:" + REPLY + "?subject=" + quote(f"Show me \u2013 {biz}"))
     hi = f"Hi {esc(first)}," if first else f"Hi {esc(biz)} team,"
@@ -362,7 +366,7 @@ def build_follow_ad(biz, first, email, site, logo=""):
         pb = "0" if last else "8px"
         return (f'<tr><td valign="top" style="color:#C1683A;font-weight:700;padding:0 10px {pb} 0">&bull;</td>'
                 f'<td style="padding:0 0 {pb};font:400 16px/1.55 {F};color:#2A2A2A"><b>{b}</b> {t}</td></tr>')
-    return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{esc(follow_ad_subject(biz))}</title>
+    return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light only"><meta name="supported-color-schemes" content="light only"><title>{esc(follow_ad_subject(biz))}</title>
 <style>body{{margin:0;padding:0;background:#EFEBE4}} @media (max-width:620px){{.w{{width:100%!important}} .px{{padding-left:20px!important;padding-right:20px!important}}}}</style></head>
 <body style="margin:0;padding:0;background:#EFEBE4">
 <div style="display:none;max-height:0;overflow:hidden;opacity:0;color:#EFEBE4">Try the quote form yourself. 5 minutes, nothing saved.</div>
