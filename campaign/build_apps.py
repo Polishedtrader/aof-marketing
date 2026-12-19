@@ -337,10 +337,23 @@ def follow_ad_subject(biz):
     return f"{biz}: quote quicker {_ad_year()} year"
 
 
-def build_follow_ad(biz, first, email, site):
+def practice_link(biz, logo, site, days=45):
+    import datetime, json, base64
+    end = (datetime.date.today() + datetime.timedelta(days=days)).isoformat()
+    d = {"n": biz, "l": art_logo(logo), "w": re.sub(r"^https?://(www\.)?", "", site or "").rstrip("/"), "x": end, "c": "Paul at MeasureFlow, 0412 706 791"}
+    k = base64.urlsafe_b64encode(json.dumps(d, separators=(",", ":")).encode()).decode().rstrip("=")
+    return "https://officeflow.measureflow.com.au/quote/?try=standard&k=" + k
+
+
+def build_follow_ad(biz, first, email, site, logo=""):
     img = AD_IMG + ("end-of-year-break-try-link-1080x1350.png" if _ad_year() == "next" else "new-year-quote-quicker-1080x1350.png")
     slug = re.sub(r"[^a-z0-9]+", "-", biz.lower()).strip("-")
-    link = esc("https://crm.measureflow.com.au/try?utm_source=email&utm_medium=followup&utm_campaign=jan-2027&utm_content=" + slug)
+    # Paul 19 Dec: personalised - the button opens THEIR practice quote with their name and logo on the letterhead.
+    link = esc(practice_link(biz, logo, site)) if logo else esc("https://crm.measureflow.com.au/try?utm_source=email&utm_medium=followup&utm_campaign=jan-2027&utm_content=" + slug)
+    _lg = logo_src(logo) if logo else ""
+    strip = (f'<tr><td class="px" style="background:#0A0A0A;padding:0 32px 26px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#FFFFFF;border-radius:12px"><tr>'
+             f'<td width="96" align="center" valign="middle" style="padding:14px 0 14px 14px"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td align="center" valign="middle" width="72" height="72" style="width:72px;height:72px;background:{lbg(biz, _lg)};border:1px solid #E6E0D6;border-radius:15px;padding:4px">{logo_or_name(_lg, biz, 24, 10)}</td></tr></table></td>'
+             f'<td valign="middle" style="padding:14px 16px;font:400 15px/1.5 \'Inter\',\'Helvetica Neue\',Arial,sans-serif;color:#2A2A2A"><b style="color:#0A0A0A">We&#8217;ve set it up for {esc(biz)}.</b> Your name and logo on the quote letterhead.<br><a href="{link}" style="color:#C1683A;font-weight:600;text-decoration:none">Open your quote form &rarr;</a></td></tr></table></td></tr>') if logo else ""
     nope = esc("mailto:" + REPLY + "?subject=" + quote(f"No thanks \u2013 {biz}") + "&body=" + quote(f"Thanks Paul, not for us right now. Please take {email} off your list.\n"))
     book = esc("mailto:" + REPLY + "?subject=" + quote(f"Show me \u2013 {biz}"))
     hi = f"Hi {esc(first)}," if first else f"Hi {esc(biz)} team,"
@@ -356,6 +369,7 @@ def build_follow_ad(biz, first, email, site):
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#EFEBE4"><tr><td align="center" style="padding:24px 12px">
 <table role="presentation" class="w" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px;background:#FAF8F4;border-radius:16px;overflow:hidden">
 <tr><td style="background:#0A0A0A;padding:0"><a href="{link}"><img src="{img}" width="600" alt="Quote quicker. The AI Office Flow quote form and a finished quote." style="display:block;width:100%;max-width:600px;height:auto;border:0"></a></td></tr>
+{strip}
 <tr><td class="px" style="padding:30px 32px 6px;font:400 16px/1.65 {F};color:#2A2A2A">
 <p style="margin:0 0 16px">{hi}</p>
 <p style="margin:0 0 16px">Quoting a kitchen shouldn&#8217;t take your whole evening.</p>
@@ -366,11 +380,11 @@ def build_follow_ad(biz, first, email, site):
 {li("Your own customer app", f"with the {esc(biz)} logo: drawings, payments and install dates")}
 {li("Reminders", "for your team and trades, so nothing gets missed", True)}
 </table>
-<p style="margin:0">Try the quote form yourself with {esc(biz)} on the quote. 5 minutes, made-up customer, nothing saved. Best on a laptop.</p>
+<p style="margin:0">Try your quote form: {esc(biz)}&#8217;s name and logo are already on it. Quote a made-up kitchen, then hit Preview to see what your customer gets. 5 minutes, nothing saved, no sign-up. Best on a laptop.</p>
 </td></tr>
 <tr><td class="px" align="center" style="padding:26px 32px 8px">
 <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td align="center" bgcolor="#C1683A" style="border-radius:10px">
-<a href="{link}" style="display:inline-block;padding:16px 28px;font:700 16px/1 {P};color:#FFFFFF;text-decoration:none;border-radius:10px">Try the quote form &rarr;</a></td></tr></table>
+<a href="{link}" style="display:inline-block;padding:16px 28px;font:700 16px/1 {P};color:#FFFFFF;text-decoration:none;border-radius:10px">Try the {esc(biz)} quote form &rarr;</a></td></tr></table>
 <div style="font:400 15px/1.6 {F};color:#2A2A2A;padding-top:16px">If it&#8217;s worth 15 minutes, <a href="{book}" style="color:#C1683A">reply</a> and I&#8217;ll show you how much time it could save you this year.</div>
 <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin-top:18px"><tr><td align="center" style="border:1px solid #CFC8BD;border-radius:10px">
 <a href="{nope}" style="display:inline-block;padding:11px 22px;font:600 14px/1 {F};color:#6B6B6B;text-decoration:none;border-radius:10px">Not for us right now</a></td></tr></table>
@@ -498,7 +512,7 @@ if __name__ == "__main__":
     ICON.update({r["business"]: r.get("icon", "") for r in people.values() if r.get("icon")})
     if len(sys.argv) > 2 and sys.argv[1] == "--follow":
         r = people[sys.argv[2].lower()]
-        open(sys.argv[3], "w").write(build_follow_ad(r["business"], r["first"], r["to"], r["site"]))
+        open(sys.argv[3], "w").write(build_follow_ad(r["business"], r["first"], r["to"], r["site"], r["logo"]))
         print(follow_ad_subject(r["business"])); sys.exit()
     if len(sys.argv) > 2 and sys.argv[1] == "--one":
         r = people[sys.argv[2].lower()]
