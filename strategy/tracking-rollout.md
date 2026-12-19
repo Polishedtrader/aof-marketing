@@ -39,3 +39,9 @@ Owner in brackets. Tick as done. Nothing is spent until Paul approves a campaign
   NEXT_PUBLIC_GOOGLE_ADS_CONVERSION, then trigger deploy. Needed before the 12 Jan search ads.
 - 27 Nov 2:08pm: dev confirmed Pixel live on production (fbevents loads, tr?id=1179568654407034&ev=PageView sent). Paul's 2:05 Test events check was blank - likely deploy timing or a Chrome blocker.
 - 1 Dec: Paul's Events Manager check (3-30 Nov): 23 PageView events, all Browser, from ecosystem.measureflow.com.au, Fri 27 Nov 2pm to Mon 30 Nov 11am (1-3 per slot, incl. weekend). Last received 30 Nov. No Lead events yet (no form sends since 27 Nov). Pixel confirmed working; Lead event still untested.
+
+## 19 Dec 2026 - /try funnel built in MeasureFlow CRM (Paul)
+- Funnel built in the CRM with an Excel download of everyone who unlocked the practice quote (for marketing to target later).
+- Follow-up texts and emails are being set up in the CRM (brief: strategy/briefs/2026-12-19-try-funnel-follow-up.md).
+- Marketing use of the export: Friday sales meeting reports unlocks by utm source/campaign, replies, bookings; contacts who ticked "can contact me" go to a warm list for January (never re-cold-emailed by the Email writer; dedupe against campaign/queue.csv).
+- Scheduled runs can't reach crm.measureflow.com.au (proxy) unless Paul allows it in Settings > Capabilities; otherwise Paul drops the weekly Excel into the project chat.
