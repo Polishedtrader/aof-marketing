@@ -191,7 +191,30 @@ def phone(logo, biz, screen):
             f'<tr><td style="padding:10px 10px 12px">{screen}</td></tr></table></td></tr></table>')
 
 
+def try_link(biz, site, logo, medium):
+    """Paul 19 Dec: every email link goes through the /try form (CRM funnel + tracking), prefilled. No personal details in the URL."""
+    slug = re.sub(r"[^a-z0-9]+", "-", (biz or "").lower()).strip("-")
+    q = {"utm_source": "email", "utm_medium": medium, "utm_campaign": "jan-2027", "utm_content": slug,
+         "business": biz, "website": re.sub(r"^https?://(www\.)?", "", site or "").rstrip("/")}
+    if logo: q["logo"] = art_logo(logo)
+    return "https://crm.measureflow.com.au/try?" + "&".join(f"{k}={quote(v, safe='')}" for k, v in q.items() if v)
+
+
+def _to_form(html_out, biz, site, logo, medium):
+    t = esc(try_link(biz, site, logo, medium))
+    html_out = re.sub(r'href="https://officeflow\.measureflow\.com\.au/preview/apps/[^"]*"', f'href="{t}"', html_out)
+    html_out = re.sub(r'href="https://officeflow\.measureflow\.com\.au/ecosystem/"', f'href="{t}"', html_out)
+    # Labels must match where the link goes now (the quote form).
+    html_out = re.sub(r'>See the ([^<]*?) apps(\s*&rarr;)?<', lambda m: f'>Try the {m.group(1)} quote form &rarr;<', html_out)
+    html_out = html_out.replace(">Watch the demo<", ">Try it yourself<").replace(">See the demo<", ">Try it yourself<")
+    return html_out
+
+
 def build(biz, first, email, site, logo, link):
+    return _to_form(_build(biz, first, email, site, logo, link), biz, site, logo, "first-email")
+
+
+def _build(biz, first, email, site, logo, link):
     logo_raw, logo = logo, logo_src(logo)
     site = re.sub(r"^https?://(www\.)?", "", site or "").rstrip("/")
     _i = icon_src(ICON.get(biz, ""), site, logo_raw) if ICON.get(biz) else ""
