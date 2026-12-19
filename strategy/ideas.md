@@ -423,3 +423,4 @@ Dropped this week: owner Facebook groups (#10).
 - Paul: the email follow-up should copy the Facebook ad, "it's hitting the mark with the hook".
 - Mock-up: campaign/drafts/followup-quote-quicker-coffs-joinery.html (ad image at top, ad wording, button to crm.measureflow.com.au/try?utm_source=email&utm_medium=followup&utm_campaign=jan-2027&utm_content=<business>). Test emailed to Paul 19 Dec (Resend 01a28bb4-700e-7a44-b2ba-958b4e249f82).
 - Once approved: replaces the current follow-up template from 18 Jan (incl. the 3 held follow-ups); image to be hosted on officeflow/ecosystem rather than GitHub raw.
+- 19 Dec, Paul: early sign - the mobile-code form is NOT stopping people; owners are interested in something new that saves them time. Keep the form (it gives the tracking). Re-check once we have ~20 visits logged (visits vs unlocks).
