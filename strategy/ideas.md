@@ -8,6 +8,9 @@ Kept by the Strategist (Thursdays). Ranked by expected sales per hour of Paul's 
 Each: what, why (evidence + source), cost (time/money), expected result, cheap 1-2 week test, status.
 Status: new / proposed / approved / testing / worked / dropped (+ why).
 
+## 19 Dec 2026 - RESULT: FB group post + /try practice quote
+- Posted 19 Dec ~9:30am (Cabinet Makers group, image quote-quicker / end-of-year-break with real screenshots, link crm.measureflow.com.au/try?utm_source=facebook&utm_campaign=cabinet-makers). 2 unlocks (enquiries) in the first hour (Paul). First: Warren Magdziarz, Qld Kitchen Centre. Compare: 18 cold emails over 4 weeks = 0 clicks. Strongest channel so far - make /try the call to action everywhere.
+
 ## Where we are (review, Thu 17 Dec 2026)
 - Still 2 sales, both Paul's network; 0 from marketing. Owner conversations from marketing: 1 (Unique Coastal) -
   no step logged since her 7 Dec roadmap. The 11 Dec decisions (A close Unique Coastal, B plain-text follow-up) aren't
