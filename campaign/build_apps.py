@@ -349,7 +349,11 @@ def build_follow_ad(biz, first, email, site, logo=""):
     img = AD_IMG + ("end-of-year-break-try-link-1080x1350.png" if _ad_year() == "next" else "new-year-quote-quicker-1080x1350.png")
     slug = re.sub(r"[^a-z0-9]+", "-", biz.lower()).strip("-")
     # Paul 19 Dec: personalised - the button opens THEIR practice quote with their name and logo on the letterhead.
-    link = esc(practice_link(biz, logo, site)) if logo else esc("https://crm.measureflow.com.au/try?utm_source=email&utm_medium=followup&utm_campaign=jan-2027&utm_content=" + slug)
+    # Paul 19 Dec: every click goes through the /try form (CRM funnel), prefilled with their details so the unlocked quote shows their name + logo.
+    _q = {"utm_source": "email", "utm_medium": "followup", "utm_campaign": "jan-2027", "utm_content": slug,
+          "business": biz, "website": re.sub(r"^https?://(www\.)?", "", site or "").rstrip("/")}
+    if logo: _q["logo"] = art_logo(logo)
+    link = esc("https://crm.measureflow.com.au/try?" + "&".join(f"{k}={quote(v, safe='')}" for k, v in _q.items() if v))
     _lg = logo_src(logo) if logo else ""
     # Paul 19 Dec: their logo straight under "quote quicker" - the ad image is split around it (top = headline, bottom = screenshots).
     strip = (f'<tr><td align="center" style="background:#0A0A0A;padding:4px 32px 18px;text-align:center">'
@@ -384,7 +388,7 @@ def build_follow_ad(biz, first, email, site, logo=""):
 {li("Your own customer app", f"with the {esc(biz)} logo: drawings, payments and install dates")}
 {li("Reminders", "for your team and trades, so nothing gets missed", True)}
 </table>
-<p style="margin:0">Try your quote form: {esc(biz)}&#8217;s name and logo are already on it. Quote a made-up kitchen, then hit Preview to see what your customer gets. 5 minutes, nothing saved, no sign-up. Best on a laptop.</p>
+<p style="margin:0">Try your quote form: {esc(biz)}&#8217;s name and logo are already on it. Quote a made-up kitchen, then hit Preview to see what your customer gets. Confirm your mobile and it opens. 5 minutes, nothing saved. Best on a laptop.</p>
 </td></tr>
 <tr><td class="px" align="center" style="padding:26px 32px 8px">
 <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td align="center" bgcolor="#C1683A" style="border-radius:10px">
