@@ -43,6 +43,8 @@ List builder checked all rows 30 Nov; re-checked 1 Dec: Concept Kitchens is MAGC
 
 18 Dec: Unique Design 14th pass (Facebook, Instagram, Houzz, Seek/Indeed, Port News) - owner still not found; Uralla Rd (Unit 3 & 4, 40 Uralla Rd) still the likelier address - ring 0455 494 140 first. Other visit-list gaps unchanged (Old Lake, Hastings, Willow, Viison, Flow, Mid Coast surnames, Macleay's Scott, Coffs Joinery's Billy). Warm list: still not in leads/ or meetings/.
 
+21 Dec (15th pass; new angles: licence aggregators, council DAs, job ads, local news; own sites blocked again - web access needs approving for scheduled runs): still no owner for Unique Design, Hastings, Viison; Old Lake (David Nosworthy) and Willow (Peter Martindale) still one source each. Unique Design: own site lists a second mobile 0447 348 936. Nu Era (Coffs): info@ now confirmed on its own site - hold lifted; Kerry Bottrell likely owner (infotek3000 + 'Kerry' in own testimonials), mob 0412 654 607. Warm list: still not in leads/ or meetings/.
+
 Next after their follow-ups (Macleay Valley 3 Dec, Karve 4 Dec):
 | Business | Owner | Address | Phone | Note |
 |---|---|---|---|---|
