@@ -47,6 +47,8 @@ List builder checked all rows 30 Nov; re-checked 1 Dec: Concept Kitchens is MAGC
 
 22 Dec (16th pass): own websites now readable (search for the site first, then open the pages it returns), so this closes the "site blocked" question. Read the sites of Hastings, Viison, Old Lake, Willow, Flow, Coffs Joinery and Unique Design: none names its owner. Willow started in Wingham in the 80s, moved to Taree in 2002. Flow is "100% locally owned and run" since 2000 - Cath and Allan are the listed contacts, ask either who owns it. Unique Design's site still says 6/25 Central Rd but the map pin on it is Pavy's Glass - ring 0455 494 140 first. ABNs for a by-hand ASIC/licence lookup: Hastings 42 619 957 489 (lic 312901C), Viison 65 117 673 239, Flow 47 095 096 423, Unique Design 25 138 642 798. Warm list: still not in leads/ or meetings/.
 
+23 Dec: no new pass on the drop-in owners (16 passes, no public angles left) - Unique Design, Hastings, Viison, Flow still need a by-hand NSW licence (verify.licence.nsw.gov.au) or ASIC lookup; Old Lake, Willow, Mid Coast leads still one source each. This run worked the VIC/QLD queue. Warm list: still not in leads/ or meetings/.
+
 Next after their follow-ups (Macleay Valley 3 Dec, Karve 4 Dec):
 | Business | Owner | Address | Phone | Note |
 |---|---|---|---|---|
@@ -63,6 +65,6 @@ Next after their follow-ups (Macleay Valley 3 Dec, Karve 4 Dec):
 | Coffs Joinery (follow-up held to Mon 18 Jan) | Billy (owner per reviews; surname not found) | 1/11 Wingara Dr, Coffs Harbour | 0423 016 857 / (02) 6652 3909 | after 18 Jan |
 
 ## Warm - Paul to contact
-Waiting for Paul's list of CabinetCare partners and MeasureFlow customers (due Fri 11 Dec per the 4 Dec meeting; still not in leads/ or meetings/ at the 22 Dec List builder run).
+Waiting for Paul's list of CabinetCare partners and MeasureFlow customers (due Fri 11 Dec per the 4 Dec meeting; still not in leads/ or meetings/ at the 23 Dec List builder run).
 
 Log each stop here after the visit (date, business, owner met y/n, outcome, next step).
