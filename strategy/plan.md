@@ -3,7 +3,7 @@
 
 # 90-day marketing plan
 
-Kept by the Strategist. Version 5, 17 Dec 2026 (v4 10 Dec, v3 3 Dec, v2 26 Nov, v1 25 Nov). Covers 25 Nov 2026 - 28 Feb 2027.
+Kept by the Strategist. Version 6, 24 Dec 2026 (v5 17 Dec, v4 10 Dec, v3 3 Dec, v2 26 Nov, v1 25 Nov). Covers 25 Nov 2026 - 28 Feb 2027.
 
 ## Goal
 3 new signed builds by 28 Feb 2027 (5 in total), from 15+ face-to-face owner conversations.
@@ -18,6 +18,9 @@ numbers from `reports/visits.md` as soon as there are 10 visits.
   is in front of the owner.
 
 ## Channels, in priority order
+000. **The /try practice quote is the call to action everywhere** (NEW v6). Every unlock gets a call from Paul inside
+   5 minutes in work hours (proposal A, 25 Dec). First test of the channel at volume: the winning post in 5 owner
+   groups, 12-16 Jan (proposal B, 25 Dec).
 00. **Close the live inbound** (Unique Coastal Kitchens): roadmap -> video call by 18 Dec -> fixed price in 48 hours
    (proposal A, 11 Dec). Then the same routine for every inbound and every sit-down.
    From 18 Jan every call and sit-down carries the "Founding three" offer, if approved (proposal A, 18 Dec).
@@ -35,6 +38,18 @@ numbers from `reports/visits.md` as soon as there are 10 visits.
    (proposal B, 18 Dec); a CNC dealer in March if that works.
 8. Later (Feb+): trade bookkeepers/accountants, ACFA (watch for 2027 dates; Kitchen+Bath Show Sydney was June),
    trade media story, a local demo night.
+
+## Changes in v6 (24 Dec 2026)
+- Evidence changed: one FB group post with real quote-form screens + /try = 2 owner enquiries in an hour (19 Dec), vs
+  0 clicks from 18 cold emails. Paul moved every email link to /try and locked in the ad-style follow-up (19 Dec).
+- So the plan now runs on unlocks: posts + emails -> unlock -> Paul rings inside 5 minutes -> 15-min look -> roadmap ->
+  fixed price in 48 hours (Founding three if approved). Owner conversations now come from two places: unlocks and the
+  ring list.
+- New weekly numbers: unlocks (by source), minutes to first call, looks booked.
+- Plain-text follow-up A/B dropped (superseded by Paul's 19 Dec follow-up).
+- 18 Jan restart checklist: 3 first emails a day + 3 held follow-ups (rebuilt with the 19 Dec template); unlock alerts on
+  Paul's phone; 5 group posts 12-16 Jan; ring list Tue 19 Jan; Unique Coastal decision by 22 Jan; Founding three terms set.
+- Pace: owner conversations from marketing 1 of 15 (+2 unlocks not yet rung); sales 0 of 3.
 
 ## Changes in v5 (17 Dec 2026)
 - The bottleneck is the step after the emails, five weeks running: no drop-in, phone hour, ring list or warm list
@@ -68,6 +83,7 @@ numbers from `reports/visits.md` as soon as there are 10 visits.
   on 18 Jan - 28 Feb: ~6 weeks x ~3 conversations a week.
 
 ## This month's focus (Dec 2026 - Jan 2027)
+- NEW 24 Dec: ring Warren + the 2nd 19 Dec unlock first week back; 5 group posts 12-16 Jan; unlock calls inside 5 min from 18 Jan.
 - NEW 17 Dec: Paul sets founding terms and his Feb-Apr build capacity before 18 Jan; offer sheet ready 14 Jan.
 - NEW 17 Dec: 18 Jan restart - 3 sends a day, 3 held follow-ups, Paul's first ring list Tue 19 Jan.
 - NEW 17 Dec: podcast pitch draft by 7 Jan; Planit note week of 18 Jan (if approved).
@@ -89,7 +105,7 @@ numbers from `reports/visits.md` as soon as there are 10 visits.
 - Customer proof + referrals and supplier reps: start once Paul approves on Fri 27 Nov.
 
 ## Numbers we track weekly
-Emails sent, opens, replies; visits; owner conversations; demos; quotes out; sales; warm intros received (by source).
+Try-form unlocks (by source) and minutes to first call; emails sent, opens, replies; visits; owner conversations; demos; quotes out; sales; warm intros received (by source).
 
 ## Website tracking (brief reply, 25 Nov 2026 - `strategy/briefs/2026-11-25-website-tracking-reply.pdf`)
 - Being built in the two website chats (not here): Meta/LinkedIn/Google tags on ecosystem.measureflow.com.au and on

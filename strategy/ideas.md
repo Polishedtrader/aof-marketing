@@ -8,6 +8,65 @@ Kept by the Strategist (Thursdays). Ranked by expected sales per hour of Paul's 
 Each: what, why (evidence + source), cost (time/money), expected result, cheap 1-2 week test, status.
 Status: new / proposed / approved / testing / worked / dropped (+ why).
 
+## Where we are (review, Thu 24 Dec 2026)
+- Still 2 sales, both Paul's network; 0 from marketing. Owner conversations from marketing: 1 (Unique Coastal, nothing
+  logged since her 7 Dec roadmap) + 2 try-form unlocks (19 Dec: Warren Magdziarz, Qld Kitchen Centre; 2nd not named).
+- THE NEWS: one FB group post with real quote-form screens + the /try link = 2 owner enquiries in an hour. 18 cold emails
+  over 4 weeks = 0 clicks. For the first time we have a channel that makes owners put their hand up. Paul has already
+  moved every email link to /try (19 Dec) and locked in the ad-style follow-up for 18 Jan.
+- The weak link has moved from "getting interest" to "acting on it": Warren's call was due Mon 22 Dec - not logged.
+  Same pattern as the phone hour, drop-in and ring list: approved, then no result reaches the chat.
+- No decisions logged on the 18 Dec items (Founding three, capacity, Planit, plain-text A/B - now superseded by Paul's
+  19 Dec follow-up, social packs, Christmas meetings).
+- Cold email: paused to 18 Jan (3 a day). 246 sendable with logos.
+- Live sites still blocked from scheduled runs (ecosystem + officeflow, unanswered permission prompt) - can't check the
+  site shows /try or the price line.
+
+## Rank this week (expected sales per hour of Paul's time)
+1. Ring every try-form unlock inside 5 minutes (#15, NEW - proposal A) - turns the one working channel into conversations
+2. Same winning post in 5 owner groups, one a day, week of 12 Jan (#16, NEW - proposal B) - more unlocks for 2 hrs of Paul
+3. Close Unique Coastal (#0d) - still the only owner with a roadmap; park on 22 Jan if silent
+4. Founding three offer (#3) - gives every unlock call and sit-down a reason to decide by 26 Feb
+5. Ring list after the follow-up (#0c) - now the ad follow-up leads to /try, so ring-list calls can open with "did you try it?"
+6. CabinetCare partners / MeasureFlow customers (#0b) - send them the plain try link personally
+7. Planit Australia intro (#14); proof + referrals (#1)
+8. Podcast (#12), supplier reps (#2), bookkeepers (#5, Feb), trade shows (#6, no 2027 dates yet), paid ads (#2b, on hold -
+   if revived, boost the exact 19 Dec post to cabinet makers, nothing else)
+
+## Ranked backlog additions (24 Dec 2026)
+
+### 15. Ring every try-form unlock inside 5 minutes - NEW, PROPOSED (next meeting)
+- What: when the CRM texts Paul "X unlocked the practice quote", he rings within 5 minutes in work hours (7am-5pm),
+  while they're still in the form. Can't ring? Send the 1-line text at once and ring the same day. Every unlock logged
+  in reports/pipeline.md the same day (who, rang y/n, minutes to call, outcome). Full script: strategy/proposals/2026-12-25.md.
+- Why: owners who unlock are doing the thing we can't get by email - looking at the system. HBR via Workato: "you
+  decrease your odds of qualifying a lead by 400% when your response time goes from 5 to 10 minutes"; of 114 B2B firms
+  none called inside 5 minutes, average phone response 14h 29m (https://www.workato.com/the-connector/lead-response-time-study/).
+  Chili Piper (unsourced): 21x more likely to qualify with a fast response than after 30+ min
+  (https://www.chilipiper.com/article/speed-to-lead-statistics). Our own: Warren's call was set for 3 days later and
+  still isn't logged.
+- Cost: ~10 min per unlock; $0. Expected: if posts give ~2 unlocks each and half answer, ~1 owner conversation per post.
+- Test: 18 Jan - 12 Feb. Keep if >= 60% of unlocks rung inside 1 hour and >= 1 in 3 books a 15-min look. Drop/rework
+  if unlocks are mostly staff or non-owners (then add "Are you the owner?" to the form - CRM brief).
+
+### 16. The winning post in 5 owner groups, one a day - NEW, PROPOSED (next meeting)
+- What: re-run the 19 Dec "quote quicker" recipe (real quote-form screens + "try it yourself" + /try link with
+  utm_campaign=<group>) in 5 different cabinet-maker/joinery owner groups, Tue 12 - Sat 16 Jan, one group a day, and
+  switch pack 4's links to /try (Social writer's ask). Paul logs views at 3 days; the CRM logs unlocks per group.
+- Why: one post = 2 enquiries in an hour; it's one data point, so the cheapest way to know if it's real is to repeat it
+  in new rooms. Group posts already proven on reach (824 / 431 views, Nov). Interactive-demo data: ungated demos get
+  more engagement (58% vs 52%) but gated ones get a few more clicks through (72% vs 69%) - a one-step gate like ours
+  isn't killing interest (Navattic 2026, https://navattic.com/report/state-of-the-interactive-product-demo-2026).
+- Cost: ~20 min a post incl. replies (~2 hrs total), SMS codes ~5-8c each. Expected: 5-10 unlocks, 2-4 owner calls.
+- Test: kill a group if 0 unlocks; keep the channel if >= 4 unlocks across the 5. Group admin rules: check each
+  group's promo rules before posting (some only allow promos on set days).
+
+### Changed / killed this week
+- #13 plain-text follow-up A/B: SUPERSEDED - Paul locked in the ad-style follow-up with /try links on 19 Dec. Revisit
+  only if the new follow-up gets 0 unlocks from the first 30 sends (~early Feb).
+- Trade shows (#6): still no 2027 ACFA events listed (https://www.acfa.net.au/category/event/, checked 24 Dec). Parked.
+- Paid ads (#2b): still on hold, but now we know WHAT we'd pay for - the proven post, not new creative.
+
 ## 19 Dec 2026 - RESULT: FB group post + /try practice quote
 - Posted 19 Dec ~9:30am (Cabinet Makers group, image quote-quicker / end-of-year-break with real screenshots, link crm.measureflow.com.au/try?utm_source=facebook&utm_campaign=cabinet-makers). 2 unlocks (enquiries) in the first hour (Paul). First: Warren Magdziarz, Qld Kitchen Centre. Compare: 18 cold emails over 4 weeks = 0 clicks. Strongest channel so far - make /try the call to action everywhere.
 
