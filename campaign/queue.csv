@@ -164,7 +164,7 @@ n,state,priority,to,subject,html_file,status,sent_date,notes,follow_date,follow_
 186,QLD,2 Next,admin@futurekitchens.com.au,"Patricia, your customers could have the Future Kitchens and Cabinets app on their phone",future-kitchens-and-cabinets.html,queued,,,,
 187,QLD,2 Next,fiona@allenscabinets.com.au,"Fiona, your customers could have the Allens Cabinets app on their phone",allens-cabinets.html,queued,,,,
 188,QLD,2 Next,john@elegantkitchens.com.au,"John, your customers could have the Elegant Kitchens & Joinery app on their phone",elegant-kitchens-joinery.html,queued,,,,
-189,QLD,2 Next,admin@anythingcabinets.com.au,"Josh and Amy, your customers could have the Anything Cabinets app on their phone",anything-cabinets.html,queued,,,,
+189,QLD,2 Next,admin@anythingcabinets.com.au,Your customers could have the Anything Cabinets app on their phone,anything-cabinets.html,queued,,"CHECK before email (List builder 25 Dec): a Kingaroy cabinet making business (WIWO) is listed for sale, ref 21211 - not named; greeting cleared (Josh and Amy only from one review)",,
 190,QLD,2 Next,sales@fandpinteriors.com,"Richard, your customers could have the F & P Interiors app on their phone",f-p-interiors.html,queued,,,,
 191,QLD,2 Next,enquiries@bccabinets.com.au,"Dan, your customers could have the B & C Cabinets app on their phone",b-c-cabinets.html,queued,,,,
 192,QLD,2 Next,info@ckandi.com.au,"Chris, your customers could have the Custom Kitchens & Interiors app on their phone",custom-kitchens-interiors.html,queued,,,,

@@ -51,6 +51,8 @@ List builder checked all rows 30 Nov; re-checked 1 Dec: Concept Kitchens is MAGC
 
 24 Dec: no new pass on the drop-in owners (no public angles left) - Unique Design, Hastings, Viison, Flow still need a by-hand NSW licence (verify.licence.nsw.gov.au) or ASIC lookup. This run re-checked 33 SA/WA/TAS/ACT/NT businesses last looked at 4-8 Dec. Warm list: still not in leads/ or meetings/.
 
+25 Dec: no new pass on the drop-in owners (no public angles left) - Unique Design, Hastings, Viison, Flow still need a by-hand NSW licence (verify.licence.nsw.gov.au) or ASIC lookup. This run re-checked 24 QLD businesses. Warm list: still not in leads/ or meetings/.
+
 Next after their follow-ups (Macleay Valley 3 Dec, Karve 4 Dec):
 | Business | Owner | Address | Phone | Note |
 |---|---|---|---|---|
@@ -67,6 +69,6 @@ Next after their follow-ups (Macleay Valley 3 Dec, Karve 4 Dec):
 | Coffs Joinery (follow-up held to Mon 18 Jan) | Billy (owner per reviews; surname not found) | 1/11 Wingara Dr, Coffs Harbour | 0423 016 857 / (02) 6652 3909 | after 18 Jan |
 
 ## Warm - Paul to contact
-Waiting for Paul's list of CabinetCare partners and MeasureFlow customers (due Fri 11 Dec per the 4 Dec meeting; still not in leads/ or meetings/ at the 24 Dec List builder run).
+Waiting for Paul's list of CabinetCare partners and MeasureFlow customers (due Fri 11 Dec per the 4 Dec meeting; still not in leads/ or meetings/ at the 25 Dec List builder run).
 
 Log each stop here after the visit (date, business, owner met y/n, outcome, next step).
