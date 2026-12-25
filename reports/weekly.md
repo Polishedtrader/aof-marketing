@@ -2,6 +2,16 @@
 
 Newest first.
 
+## Week ending Fri 25 Dec 2026 (Christmas Day, pause)
+Doc: https://claude.ai/artifact/7XawmFTduigUBQQri2adHV (PDF in meetings/AOF-sales-meeting-2026-12-25.pdf)
+- Headline: pause week, nothing went out - but one FB post to the /try quote form (19 Dec) got 2 owner enquiries in an hour, more than 18 cold emails in 4 weeks. Approve ringing every unlock inside 5 minutes and the 5-group post test 12-16 Jan; ring Warren first week back.
+- This week: 0 first emails, 0 follow-ups, 0 replies/bounces/no-thanks; 3 follow-ups still held for Mon 18 Jan 8:30am. 0 unlocks, calls or visits logged.
+- All-time: 18 emailed, 18 delivered, 14 follow-ups delivered, 0 clicked, 0 interested replies, 0 bounced, 1 no-thanks (CDCM), 1 skipped (Bago). Subject test A 5 / B 4, both 0 clicks. /try unlocks 2 (19 Dec post). Visits 0, owners met 0, demos 0, sales from marketing 0 (2 total).
+- Queue: 308 queued, 256 not Low, 245 with a logo and not Low (~16 weeks at 3 a day from 18 Jan); 131 complete with owner.
+- Reports: 5 of 6 in - Email missing again (pause; stand-in written). All 7 tasks ran. Corrections: Inbox 19 emailed (18); Lead research 246 sendable, NSW 87/ACT 7/NT 6 (245, NSW 86/ACT 6/NT 7) and re-asked Designer Living (settled 4 Dec).
+- 18 Dec decisions: none answered. Up for sign-off: 1 Proposal A ring unlocks inside 5 min; 2 Proposal B post in 5 groups 12-16 Jan + pack 4 to /try + "no account needed"; 3 social pack 5; 4 Warren / 2nd unlock outcome; 5 Founding three + Feb-Apr capacity; 6 skip 1 Jan meeting, meet 8 Jan.
+- PDF: Resend upload host blocked from the cloud and the PDF (79 KB) too big to pass inline from here; emailed without attachment (PDF in repo, doc link has everything). Email Resend 01a2ab57-06b4-7820-bc84-607332309240.
+
 ## Week ending Fri 18 Dec 2026 (Christmas pause)
 Doc: https://claude.ai/artifact/Xze9q7VJy6dCssTHJPC1iY (PDF in meetings/AOF-sales-meeting-2026-12-18.pdf)
 - Headline: paused week - 0 sends, 0 replies, 0 owner calls logged; 11 Dec decisions still unanswered. Before 18 Jan: ring Nicole (Unique Coastal), set the "Founding three" offer, say Feb-Apr build capacity.
