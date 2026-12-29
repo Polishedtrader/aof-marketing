@@ -57,6 +57,8 @@ List builder checked all rows 30 Nov; re-checked 1 Dec: Concept Kitchens is MAGC
 
 29 Dec: no new pass on the drop-in owners (no public angles left) - Unique Design, Hastings, Viison, Flow still need a by-hand NSW licence (verify.licence.nsw.gov.au) or ASIC lookup. This run re-checked 14 (6 no-logo + 8 NSW owner gaps): businesses' own sites and the Houzz image host were blocked again (fetch permission not answered in scheduled runs), so 0 logos, 0 owners. Warm list: still not in leads/ or meetings/.
 
+30 Dec: no new pass on the drop-in owners (no public angles left) - Unique Design, Hastings, Viison, Flow still need a by-hand NSW licence (verify.licence.nsw.gov.au) or ASIC lookup. This run re-checked 25 (11 no-logo + 14 oldest owner gaps, QLD/SA/VIC): businesses' own sites and the Houzz image host still blocked (fetch approval unanswered in scheduled runs), so 0 logos, 0 owners. New: Campbells Kitchen Cabinets (Townsville) and Regalline (Bundaberg) are both listed for sale - worth knowing before any visit or call. Warm list: still not in leads/ or meetings/.
+
 Next after their follow-ups (Macleay Valley 3 Dec, Karve 4 Dec):
 | Business | Owner | Address | Phone | Note |
 |---|---|---|---|---|
@@ -73,6 +75,6 @@ Next after their follow-ups (Macleay Valley 3 Dec, Karve 4 Dec):
 | Coffs Joinery (follow-up held to Mon 18 Jan) | Billy (owner per reviews; surname not found) | 1/11 Wingara Dr, Coffs Harbour | 0423 016 857 / (02) 6652 3909 | after 18 Jan |
 
 ## Warm - Paul to contact
-Waiting for Paul's list of CabinetCare partners and MeasureFlow customers (due Fri 11 Dec per the 4 Dec meeting; still not in leads/ or meetings/ at the 29 Dec List builder run).
+Waiting for Paul's list of CabinetCare partners and MeasureFlow customers (due Fri 11 Dec per the 4 Dec meeting; still not in leads/ or meetings/ at the 30 Dec List builder run).
 
 Log each stop here after the visit (date, business, owner met y/n, outcome, next step).
