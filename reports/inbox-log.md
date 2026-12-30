@@ -2,6 +2,7 @@
 
 Newest first: when checked, what was found.
 
+- 30 Dec 2026 11:53: No bounces, complaints or failures (no new campaign sends - Christmas pause; G & A still opened; no new suppressions). No new campaign replies since the 7:53am check (inbox, archive, spam; only new thread is a 30 Dec 9:40am CRM missed-call notice). Pending follow-ups: none scheduled; Coffs Harbour, G & A and Coffs Joinery held for Mon 18 Jan. Nothing to act on.
 - 30 Dec 2026 07:53: No bounces, complaints or failures (no new campaign sends - Christmas pause; Coffs Joinery and G & A still opened; no new suppressions). No new campaign replies since 29 Dec 11:53 (inbox, archive, spam; newest thread still the 26 Dec CRM new-job notice). Pending follow-ups: none scheduled; Coffs Harbour, G & A and Coffs Joinery held for Mon 18 Jan. Nothing to act on.
 - 29 Dec 2026 11:53: No bounces, complaints or failures (no new campaign sends - Christmas pause; no new suppressions). No new campaign replies since the 7:53am check (inbox, archive, spam; newest thread still the 26 Dec CRM new-job notice). Pending follow-ups: none scheduled; Coffs Harbour, G & A and Coffs Joinery held for Mon 18 Jan. Nothing to act on.
 - 29 Dec 2026 07:53: No bounces, complaints or failures (no new campaign sends - Christmas pause; no new suppressions). No new campaign replies since 28 Dec 11:53 (inbox, archive, spam; newest thread still the 26 Dec CRM new-job notice). Pending follow-ups: none scheduled; Coffs Harbour, G & A and Coffs Joinery held for Mon 18 Jan. Nothing to act on.
