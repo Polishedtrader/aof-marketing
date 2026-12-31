@@ -61,6 +61,8 @@ List builder checked all rows 30 Nov; re-checked 1 Dec: Concept Kitchens is MAGC
 
 31 Dec: no new pass on the drop-in owners (no public angles left) - Unique Design, Hastings, Viison, Flow still need a by-hand NSW licence (verify.licence.nsw.gov.au) or ASIC lookup. This run re-checked 16 (11 no-logo + 5 NSW owner gaps): businesses' own sites blocked for the 3rd run running (fetch approval unanswered in scheduled runs); directories open but show no logos or owners - 0 logos, 0 owners. Cobram K&C address: 8 or 10 Park Ct - check. Warm list: still not in leads/ or meetings/.
 
+1 Jan: no new pass on the drop-in owners (no public angles left) - Unique Design, Hastings, Viison, Flow still need a by-hand NSW licence (verify.licence.nsw.gov.au) or ASIC lookup. This run re-checked 6 of the 11 without a logo: own sites blocked for the 4th run running and the Houzz image host is blocked to the shell, so 0 logos, 0 owners. Warm list: still not in leads/ or meetings/.
+
 Next after their follow-ups (Macleay Valley 3 Dec, Karve 4 Dec):
 | Business | Owner | Address | Phone | Note |
 |---|---|---|---|---|
@@ -77,6 +79,6 @@ Next after their follow-ups (Macleay Valley 3 Dec, Karve 4 Dec):
 | Coffs Joinery (follow-up held to Mon 18 Jan) | Billy (owner per reviews; surname not found) | 1/11 Wingara Dr, Coffs Harbour | 0423 016 857 / (02) 6652 3909 | after 18 Jan |
 
 ## Warm - Paul to contact
-Waiting for Paul's list of CabinetCare partners and MeasureFlow customers (due Fri 11 Dec per the 4 Dec meeting; still not in leads/ or meetings/ at the 31 Dec List builder run).
+Waiting for Paul's list of CabinetCare partners and MeasureFlow customers (due Fri 11 Dec per the 4 Dec meeting; still not in leads/ or meetings/ at the 1 Jan List builder run).
 
 Log each stop here after the visit (date, business, owner met y/n, outcome, next step).
