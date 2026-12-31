@@ -8,6 +8,63 @@ Kept by the Strategist (Thursdays). Ranked by expected sales per hour of Paul's 
 Each: what, why (evidence + source), cost (time/money), expected result, cheap 1-2 week test, status.
 Status: new / proposed / approved / testing / worked / dropped (+ why).
 
+## Where we are (review, Thu 31 Dec 2026)
+- Christmas week: nothing sent, nothing posted, no new unlocks, replies or calls logged. Still 2 sales (Paul's network), 0 from marketing.
+- Owner conversations from marketing: 1 (Unique Coastal, silent since 7 Dec) + 2 /try unlocks (Warren 19 Dec, not rung after 12 days; 2nd still unnamed).
+- Open with no decision: 25 Dec A (ring unlocks in 5 min) + B (5-group post, pack 6 ready), 18 Dec Founding three + Feb-Apr capacity, Planit, packs 4-5, warm list. The 1 Jan meeting is likely skipped (Paul asked 30 Dec).
+- The pattern hasn't changed in six weeks: approved owner-contact steps that need Paul's time don't get logged. So this week's thinking is: take Paul out of the first step where we can. Let owners who unlock book themselves.
+- Own sites (ecosystem, officeflow /ecosystem/, /roadmap/) still blocked from scheduled runs; Jobman's site too.
+
+## Rank this week (expected sales per hour of Paul's time)
+1. Owners book their own 15-min look from the unlock (#17, NEW - proposal A, 1 Jan): booking link on the thank-you screen + in text 1, so a lead isn't waiting on Paul's phone
+2. Ring every unlock inside 5 minutes (#15) - still right when Paul can; #17 catches the ones he can't
+3. Winning post in 5 owner groups, 12-16 Jan (#16, pack 6 ready)
+4. Close or park Unique Coastal by 22 Jan (#0d)
+5. Founding three (#3) - needs Paul's Feb-Apr capacity
+6. Ring list after the follow-up (#0c); warm list (#0b)
+7. Planit (#14); proof + referrals (#1)
+8. ACFA Business membership for event access (#18, NEW, Feb test); Kitchen+Bath Show Melbourne 3-5 Jun 2027 (#6); podcast (#12); supplier reps (#2); bookkeepers (#5); paid ads (#2b, hold)
+
+## Ranked backlog additions (31 Dec 2026)
+
+### 17. Owners book their own 15-min look straight from the unlock - NEW, PROPOSED (next meeting)
+- What: on the /try thank-you screen and in the first text after unlocking, a "Pick a 15-min time with Paul" link
+  (Paul's free slots, next 5 working days). The 19 Dec funnel brief only offers the booking link in text 2, 3 days
+  later. Move it forward to minute 0 and keep text 2 as the reminder. Paul still gets the unlock alert and rings if he can.
+- Why: the hot moment is while they're in the form (Workato/HBR, 5 vs 10 minutes = 400% worse odds,
+  https://www.workato.com/the-connector/lead-response-time-study/). Our own evidence: the one named unlock (Warren,
+  19 Dec) has waited 12 days for a call. A self-booked slot doesn't depend on Paul being free at 10:06am on a
+  Saturday morning. Competitors live on free trials and self-serve onboarding (Jobman 14-day trial; ServiceM8 and
+  Tradify run on trial + support). Service.com.au's founders found free trials alone don't convert: "nobody would actually give us any money"
+  until they picked up the phone (SmartCompany, 2017,
+  https://www.smartcompany.com.au/entrepreneurs/how-dan-kerr-grew-tradie-platform-service-com-au-into-a-1-8-million-business-after-spending-three-months-landing-its-first-customer/).
+  So we pair the self-serve try with a human call that books itself.
+- Cost: Paul ~5 min to paste the brief + keeping ~6 slots a week open; build in the MeasureFlow CRM chat. $0.
+- Expected: unknown. Our guess: 1 in 4 unlocks books themselves, which is more than are being rung now.
+- Test: 18 Jan - 12 Feb. Keep if >= 1 in 5 unlocks self-books. Drop the screen link (keep text 2) if bookings are mostly non-owners or no-shows > 50%.
+- Brief: strategy/briefs/2026-12-31-try-book-at-unlock.md (for the MeasureFlow CRM chat).
+
+### 18. ACFA Business membership as an event pass - NEW (Feb test, not proposed yet)
+- What: join ACFA at a level that gets free chapter-event tickets; go to the next NSW/QLD chapter night as a visitor
+  with the iPad demo and talk to owners.
+- Why: ACFA's NSW chapter ran a factory tour (Craftmark, South Windsor, 29 Sep 2026) with Blum, Häfele, Momo and
+  Wilson & Bradley showing. "1 Free Ticket is for ACFA Business Plus and Premium Members Only"
+  (https://www.acfa.net.au/nsw-chapter-event-september-2026/). Those rooms are cabinet makers plus the supplier reps
+  we want as door-openers (#2). Earlier free events: Biesse Material Week, Cutting Edge Growth Expo
+  (https://www.acfa.net.au/category/event/).
+- Unknowns: membership price (not on the pages read); no 2027 chapter dates listed yet (checked 31 Dec).
+- Cost: membership fee (unknown) + ~4 hrs per event of Paul. Test: one event; keep if >= 2 owner conversations.
+
+### Changed / killed this week
+- #6 trade shows: Kitchen+Bath Show Melbourne listed for 3-5 June 2027, MCEC (third-party listing,
+  https://www.tradefairdates.com/Kitchen+Bath-Show-M7029/Melbourne.html - confirm on the organiser's site). Trade
+  entry was free with the ACFA code in 2026. Visitor only, iPad demo. Moved from "parked" to "plan for June".
+- Proof (#1): ServiceM8's customer page is just logo + owner's name + one line ("ServiceM8 has given us freedom"),
+  https://www.servicem8.com/customer-stories. We don't need a video to start: one owner line with Paul's written OK.
+- Cabneo (a competitor) on Jobman: "the value depends on setting up and maintaining more of the business inside the
+  system" (https://cabneo-public.pages.dev/articles/cabinet-software-comparison). Same setup-burden angle our
+  "we build it and train your staff on site" answers.
+
 ## Where we are (review, Thu 24 Dec 2026)
 - Still 2 sales, both Paul's network; 0 from marketing. Owner conversations from marketing: 1 (Unique Coastal, nothing
   logged since her 7 Dec roadmap) + 2 try-form unlocks (19 Dec: Warren Magdziarz, Qld Kitchen Centre; 2nd not named).

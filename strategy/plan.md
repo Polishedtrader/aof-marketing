@@ -3,7 +3,7 @@
 
 # 90-day marketing plan
 
-Kept by the Strategist. Version 6, 24 Dec 2026 (v5 17 Dec, v4 10 Dec, v3 3 Dec, v2 26 Nov, v1 25 Nov). Covers 25 Nov 2026 - 28 Feb 2027.
+Kept by the Strategist. Version 7, 31 Dec 2026 (v6 24 Dec, v5 17 Dec, v4 10 Dec, v3 3 Dec, v2 26 Nov, v1 25 Nov). Covers 25 Nov 2026 - 28 Feb 2027.
 
 ## Goal
 3 new signed builds by 28 Feb 2027 (5 in total), from 15+ face-to-face owner conversations.
@@ -18,7 +18,8 @@ numbers from `reports/visits.md` as soon as there are 10 visits.
   is in front of the owner.
 
 ## Channels, in priority order
-000. **The /try practice quote is the call to action everywhere** (NEW v6). Every unlock gets a call from Paul inside
+000. **The /try practice quote is the call to action everywhere** (NEW v6). From 18 Jan owners can also book their own
+   15-min look from the thank-you screen and the first text (NEW v7, proposal A 1 Jan) so no unlock waits on Paul's phone. Every unlock gets a call from Paul inside
    5 minutes in work hours (proposal A, 25 Dec). First test of the channel at volume: the winning post in 5 owner
    groups, 12-16 Jan (proposal B, 25 Dec).
 00. **Close the live inbound** (Unique Coastal Kitchens): roadmap -> video call by 18 Dec -> fixed price in 48 hours
@@ -38,6 +39,14 @@ numbers from `reports/visits.md` as soon as there are 10 visits.
    (proposal B, 18 Dec); a CNC dealer in March if that works.
 8. Later (Feb+): trade bookkeepers/accountants, ACFA (watch for 2027 dates; Kitchen+Bath Show Sydney was June),
    trade media story, a local demo night.
+
+## Changes in v7 (31 Dec 2026)
+- No new results (Christmas week). Evidence that changed it: Warren's unlock has waited 12 days for a call. The step
+  that needs Paul live is still where leads stall, so the plan adds self-booking at the moment of unlock (#17).
+- Kitchen+Bath Show Melbourne 3-5 Jun 2027 (third-party listing) goes in as a June visitor day; ACFA membership for
+  chapter-event access tested in Feb (#18).
+- Pace unchanged: owner conversations 1 of 15 (+2 unlocks not rung); sales 0 of 3. If Paul can't take ~3 looks a week
+  from 18 Jan, the 3 sales move to March - say so at the first meeting back.
 
 ## Changes in v6 (24 Dec 2026)
 - Evidence changed: one FB group post with real quote-form screens + /try = 2 owner enquiries in an hour (19 Dec), vs
@@ -83,6 +92,7 @@ numbers from `reports/visits.md` as soon as there are 10 visits.
   on 18 Jan - 28 Feb: ~6 weeks x ~3 conversations a week.
 
 ## This month's focus (Dec 2026 - Jan 2027)
+- NEW 31 Dec: self-booking link live on /try before 18 Jan (brief 2026-12-31); first meeting back decides 25 Dec A+B, pack 6, Founding three, capacity.
 - NEW 24 Dec: ring Warren + the 2nd 19 Dec unlock first week back; 5 group posts 12-16 Jan; unlock calls inside 5 min from 18 Jan.
 - NEW 17 Dec: Paul sets founding terms and his Feb-Apr build capacity before 18 Jan; offer sheet ready 14 Jan.
 - NEW 17 Dec: 18 Jan restart - 3 sends a day, 3 held follow-ups, Paul's first ring list Tue 19 Jan.
