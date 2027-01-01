@@ -2,6 +2,18 @@
 
 Newest first.
 
+## Week ending Fri 1 Jan 2027 (New Year's Day, pause)
+Doc: https://claude.ai/artifact/24uoejvFkDGbnt6J7XuVVf (PDF in meetings/AOF-sales-meeting-2027-01-01.pdf)
+- Headline: pause week - 0 sends, 0 replies, 0 calls logged; Warren Magdziarz (Qld Kitchen Centre) has waited 13 days since his /try unlock. Ring him Tue 5 Jan; answer the 8 restart decisions by Fri 15 Jan.
+- Meeting ran as scheduled: Paul's 30 Dec question (skip 1 Jan, meet 8 Jan) had no answer. Kept short.
+- This week: 0 first emails, 0 follow-ups, 0 replies/bounces/no-thanks; 3 follow-ups held for Mon 18 Jan 8:30am. 0 unlocks, calls or visits logged.
+- All-time: 18 emailed, 18 delivered, 14 follow-ups delivered, 0 clicked, 0 interested replies, 0 bounced, 1 no-thanks (CDCM), 1 skipped (Bago). Subject test A 5 / B 4, both 0 clicks. /try unlocks 2 (19 Dec). Visits 0, owners met 0, demos 0, sales from marketing 0 (2 total).
+- Queue: 308 queued, 256 not Low, 245 with a logo and not Low (~16 weeks at 3 a day from 18 Jan); 11 not-Low without a logo.
+- Reports: 5 of 6 in - Email missing (pause; stand-in written). All 7 tasks ran. Corrections: Inbox 19 emailed (18); Lead research 246/12 (245/11) and re-asked Designer Living (settled 4 Dec).
+- Up for sign-off: 1 Warren call Tue 5 Jan; 2 Proposal A self-booking at unlock; 3 ring unlocks inside 5 min; 4 pack 6 in 5 groups 12-16 Jan + name group 5; 5 Feb-Apr capacity + Founding three perk; 6 Unique Coastal last call by 22 Jan; 7 website access or List builder weekly / inbox daily; 8 next meeting 8 or 15 Jan.
+- Ring/visit list for week of 11 Jan: the 14 NSW owners with both emails (Port Macquarie 6, Wauchope, Kempsey, Nambucca, Taree 5); Coffs 3 from 21 Jan.
+- PDF: Resend upload host blocked from the cloud (proxy 403) and the PDF (89 KB) too large to pass inline from here; emailed without attachment (PDF in repo, doc link has everything). Email Resend 01a2cf63-43bf-7c94-92e5-80ce6a80192f.
+
 ## Week ending Fri 25 Dec 2026 (Christmas Day, pause)
 Doc: https://claude.ai/artifact/7XawmFTduigUBQQri2adHV (PDF in meetings/AOF-sales-meeting-2026-12-25.pdf)
 - Headline: pause week, nothing went out - but one FB post to the /try quote form (19 Dec) got 2 owner enquiries in an hour, more than 18 cold emails in 4 weeks. Approve ringing every unlock inside 5 minutes and the 5-group post test 12-16 Jan; ring Warren first week back.
